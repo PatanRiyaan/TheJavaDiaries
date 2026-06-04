@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Point
+comment0.text=\r\n\ [ISC\ 2010]\r\nthe\ coordinate\ of\ a\ point\ on\ a\ two\ dimensional\ plane\ can\ be\ represented\ by\ P(x,y);\r\nan\ 'x'\ co-ordnate\ and\ a\ 'y'\ co-ordinate\r\nCo-ordinates\ of\ the\ midpoint\ between\ the\ points\ (2,3),\ (4,7)\ can\ be\ calculated\ as\:\ (2+4)/2,\ (3+7)/2\r\n\=(3,5)\r\nClass\ Name\:\ Point\r\nDatamemebers\:\ x,\ y\:\ to\ store\ x,\ y\ co-oridnates\r\nMember\ functions\:\r\nPoint()\:\ constructor\ to\ initialise\ x\ \=\ 0,\ y\ \=\ 0;\r\nvoid\ readpoint()\:\ to\ input\ the\ coodinates\ x\ and\ y\r\nvoid\ displaypoint()\:\ to\ print\ x,\ y\ using\ suitable\ headings\r\nPoint\ midpoint(Point\ A,\ Point\ B)\:\ to\ calculate\ the\ midpoint\ betwen\ the\ two\ given\ points\ p1\ ans\ p2\ and\ returns\ them.\r\nWhat\ is\ the\ ue/advantage\ of\ retrning\ object\ from\ a\ function\ and\ when\ it\ is\ required?\r\n
+comment1.params=
+comment1.target=Point()
+comment2.params=
+comment2.target=void\ readpoint()
+comment3.params=
+comment3.target=void\ displaypoint()
+comment4.params=A\ B
+comment4.target=Point\ midpoint(Point,\ Point)
+comment5.params=
+comment5.target=void\ main()
+numComments=6

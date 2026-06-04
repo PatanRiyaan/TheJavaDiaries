@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=SymMatrix
+comment0.text=\r\nWrite\ a\ program\ to\ declare\ a\ square\ matrix\ A[][]\ of\ order\ M\ \u00D7\ M\ where\ \r\n\u2018M\u2019\ is\ the\ number\ of\ rows\ and\ the\ number\ of\ columns,\ such\ that\ M\ must\ be\ greater\ than\ 2\ and\ less\ than\ 10.\r\n\r\nAccept\ the\ value\ of\ M\ as\ user\ input.\ Display\ an\ appropriate\ message\ for\ an\ invalid\ input.\ \r\nAllow\ the\ user\ to\ input\ integers\ into\ this\ matrix.\ Perform\ the\ following\ tasks\:\r\n(a)\ Display\ the\ original\ matrix.\r\n(b)\ Check\ if\ the\ given\ matrix\ is\ said\ to\ be\ symmetric\ or\ not.\ \r\nA\ square\ matrix\ is\ said\ to\ be\ symmetric,\ \r\nif\ the\ element\ of\ the\ ith\ row\ and\ jth\ column\ is\ equal\ to\ the\ element\ of\ the\ jth\ row\ and\ ith\ column.\r\n(c)\ Find\ the\ sum\ of\ the\ elements\ of\ left\ diagonal\ and\ the\ \r\nsum\ of\ the\ elements\ of\ right\ diagonal\ of\ the\ matrix\ and\ display\ them.\r\nExample\ 1\r\nINPUT\:\r\nM\ \=\ 3\r\nEnter\ elements\ of\ the\ matrix\:\r\n1\ 2\ 3\r\n2\ 4\ 5\r\n3\ 5\ 6\r\nOUTPUT\:\r\nORIGINAL\ MATRIX\r\n1\ 2\ 3\r\n2\ 4\ 5\r\n3\ 5\ 6\r\nTHE\ GIVEN\ MATRIX\ IS\ SYMMETRIC.\r\nTHE\ SUM\ OF\ THE\ LEFT\ DIAGONAL\ \=\ 11\r\nTHE\ SUM\ OF\ THE\ RIGHT\ DIAGONAL\ \=\ 10\r\nExample\ 2\r\nINPUT\:\r\nM\ \=\ 4\r\nEnter\ elements\ of\ the\ matrix\:\r\n7\ 8\ 9\ 2\r\n4\ 5\ 6\ 3\r\n8\ 5\ 3\ 1\r\n7\ 6\ 4\ 2\r\nOUTPUT\:\r\nORIGINAL\ MATRIX\r\n7\ 8\ 9\ 2\r\n4\ 5\ 6\ 3\r\n8\ 5\ 3\ 1\r\n7\ 6\ 4\ 2\r\nTHE\ GIVEN\ MATRIX\ IS\ NOT\ SYMMETRIC.\r\nTHE\ SUM\ OF\ THE\ LEFT\ DIAGONAL\ \=\ 17\r\nTHE\ SUM\ OF\ THE\ RIGHT\ DIAGONAL\ \=\ 20\r\nExample\ 3\r\nINPUT\:\ M\ \=\ 12\r\nOUTPUT\:\ SIZE\ IS\ OUT\ OF\ RANGE.\r\n\r\n
+comment1.params=M
+comment1.target=SymMatrix(int)
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=
+comment3.target=void\ printArr()
+comment4.params=
+comment4.target=boolean\ checkSym()
+comment5.params=
+comment5.target=void\ sumDia()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

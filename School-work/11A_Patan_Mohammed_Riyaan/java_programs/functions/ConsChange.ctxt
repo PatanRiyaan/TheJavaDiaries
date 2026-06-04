@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=ConsChange
+comment0.text=\r\n\ A\ class\ ConsChange\r\n\ Class\ Name\:\ ConsChange\r\n\ Data\ memebrs/Instance\ variables\:\r\n\ word\:\ stores\ the\ word\r\n\ len\:\ stores\ the\ length\ of\ the\ word\r\n\ Member\ functions/methods\:\ \r\n\ ConsChange()\:\ default\ constructor\r\n\ void\ readword()\:\ accpt\ the\ word\ is\ lowercase\r\n\ void\ shiftcons()\:\ shifyts\ all\ consonants\ of\ the\ word\ at\ the\ beginning\ followed\ by\ vowels\:\ e.g,\ spoon\ becomes\ spnoo\r\n\ void\ changeword()\:\ changes\ the\ case\ of\ all\ occuring\ consonants\ of\ the\ shifted\ word\ to\ uppercase\:\ e.g.,\ spnoo\ ->\ SPNoo\r\n\ void\ show()\:\ displays\ the\ original,\ shifted\ and\ the\ changed\ word;\r\n\ Specify\ the\ class\ ConsChange\ giving\ the\ details\ of\ the\ constructor(),\ void\ readword(),\ void\ shiftcons(),\ void\ changeword(),\ void\ show().\r\n\ Define\ the\ main()\ function\ to\ create\ an\ object\ and\ call\ the\ functions\ accordingly\ to\ enable\ the\ task.\r\n\ [ISC\ -\ PYQ]\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (11-05-24)\r\nString\ args[]\r\n
+comment1.params=
+comment1.target=ConsChange()
+comment2.params=
+comment2.target=void\ readword()
+comment3.params=
+comment3.target=void\ shiftcons()
+comment4.params=
+comment4.target=void\ changeword()
+comment5.params=
+comment5.target=void\ show()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

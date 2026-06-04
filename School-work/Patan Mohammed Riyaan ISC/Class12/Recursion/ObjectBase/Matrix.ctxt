@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Matrix
+comment0.text=\r\nA\ class\ Matrix\ continas\ a\ 2D\ array\ of\ order\ n\ *\ n\ and\ the\ maximum\ valye\ of\ n\ \=\ 5;\r\nClass\ nmae\:\ Matrix\r\nData\ memebers\:\r\narr[][]\ \:\ to\ store\ the\ matrix;\r\nm\ \:\ to\ store\ the\ numebr\ of\ rows\r\nn\ \:\ to\ store\ the\ number\ of\ columns\r\nMember\ Function\r\nMatrix(int\ mm,\ int\ nn)\ \:\ paramterised\ constructor\ for\ m\ \=mm;\ n\ \=\ nn;\r\nvoid\ fillArray()\ \:\ to\ get\ the\ elements\ of\ the\ matrix\r\nMatrix\ subMat(Matrix\ A,\ Matrix\ B)\ \:\ is\ to\ subtract\ Matrix\ A\ from\ matrix\ B\r\nvoid\ display()\ \:\ print\ the\ resultant\ matrix,\ A\ and\ B.\r\nMatrix\ Addition\ Matrix\ substraction,\ Matrix\ multiplication\r\n
+comment1.params=mm\ nn
+comment1.target=Matrix(int,\ int)
+comment2.params=
+comment2.target=void\ fillArray()
+comment3.params=A\ B
+comment3.target=Matrix\ subMat(Matrix,\ Matrix)
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

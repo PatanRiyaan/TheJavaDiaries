@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=ddaQ
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ ddaQ\ here.\r\n\ Write\ a\ java\ program\ to\ accept\ three\ characters\ and\ display\ the\ square\ matrix\ \r\n\ e.g\:-\ 1\ -\ *,\ 2\ -\ ?\ ,\ 3\ \=\ \#\r\n\ format\:\ \r\n\ \#\ *\ *\ \#\r\n\ ?\ \#\ \#\ ?\r\n\ ?\ \#\ \#\ ?\r\n\ \#\ *\ *\ \#\r\n\ \r\n\ Daigonals\:\ third\ characater;\ \r\n\ 1st\ Char\ in\ the\ upper\ and\ lower\ intersection\ of\ diagonals\r\n\ 2nd\ char\ in\ the\ left\ and\ right\ intersection\ of\ the\ diagonals\ *\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (26-08024)\r\n
+comment1.params=
+comment1.target=void\ main()
+numComments=2

@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=DDA_Three
+comment0.text=\r\n1.\ Sum\ of\ Diagonals\ Principal,\ Secondary\ -\ Done\r\n2.\ Transpose\ -\ Done\r\n3.\ Sum\ of\ rows\ and\ columns\ -\ Done\r\n4.\ Sum\ of\ all\ elements\ -\ Done\r\n5.\ Mirror\ Image\ -\ Done\r\n6.\ Upper\ and\ lower\ Principal\ Digonal\ -\ Done\r\nUpper\ symmetry\:\ Upper\ than\ Principal\ Diagonal\r\nLower\ symmetry\:\ Below\ than\ Principal\ Diagnal\r\n7.\ Cyclic\ solution\ row\ and\ column\ wise\ -\ Done,\ Column\ -\ TODO\r\n8.\ SDA\ to\ DDA,\ and\ DDA\ to\ SDA\ Use\ this\ for\ sorting\r\n9.\ Boundary\ Elemnts\ -\ Done\r\n10.\ Non-Boundary\ Elements\ -\ Done\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (12.08.24)\r\n\ 12\r\n\ 34\r\n\ 43\r\n\ 21\r\n
+comment1.params=
+comment1.target=void\ main()
+numComments=2

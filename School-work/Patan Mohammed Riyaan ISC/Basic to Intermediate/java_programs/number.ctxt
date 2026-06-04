@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=number
+comment0.text=\r\n\ Question\:\ (1)\ Determine\ whether\ a\ deficient,\ abundant\ or\ a\ prefect\ number.\r\n\ A\ positive\ integer\ 'n'\ and\ it's\ positive\ divisors,\ \r\n\ e.g.,\ n\ \=\ 18;\ divisors\ \=>\ 1,2,3,6,9,18\r\n\ Deficient\ if\ \=>\ sum\ of\ it's\ factors\ \ <\ 2*n(the\ number)\r\n\ Abundant\ if\ \=>\ sum\ of\ it's\ factors\ \ >\ 2*n(the\ number)\r\n\ Perfect\ if\ \=>\ sum\ of\ it's\ factors\ \=\ 2*n(the\ number)\r\n\ \r\n\ (2)\ Run\ a\ loop\ display\ all\ D,P,A\ between\ two\ ranges;\r\n\ \r\n\ @author\ (Patan\ Moahmmed\ Riyaan)\r\n\ @version\ (2.7.24)\r\n
+comment1.params=m
+comment1.target=int\ def(int)
+comment2.params=m
+comment2.target=int\ per(int)
+comment3.params=m
+comment3.target=int\ abu(int)
+comment4.params=u\ l
+comment4.target=int\ limit(int,\ int)
+comment5.params=
+comment5.target=void\ main()
+numComments=6

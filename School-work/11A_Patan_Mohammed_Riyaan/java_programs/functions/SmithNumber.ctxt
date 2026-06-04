@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=SmithNumber
+comment0.text=\r\n\ 4.\ Smith\ Number\:\ A\ smith\ number\ is\ a\ composite\ number\ whose\ sum\ of\ the\ digits\ \r\n\ equals\ the\ sum\ of\ its\ PRIME\ factors\r\n\ e.g.,\ 85,\ Sum\ of\ digits\:\ 8\ +\ 5\ \=\ 13,\ \r\n\ factors\:\ 5,\ 17\ \=>\ Sum\ of\ each\ digit\ of\ the\ factors\:\ 5\ +\ 1\ +\ 7\ \=\ 13\r\n\ default\ constructor,\ void\ accept,\ void\ calcualte,\ and\ void\ display();\r\n\ WAP\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=SmithNumber()
+comment2.params=n
+comment2.target=boolean\ isPrime(int)
+comment3.params=n
+comment3.target=void\ primeFact(int)
+comment4.params=
+comment4.target=void\ calculate()
+comment5.params=
+comment5.target=void\ accept()
+comment6.params=
+comment6.target=void\ display()
+comment7.params=
+comment7.target=void\ main()
+numComments=8

@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=CardGame
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ CardGame\ here.\r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=cc
+comment1.target=CardGame(int)
+comment2.params=v
+comment2.target=void\ addCard(int)
+comment3.params=
+comment3.target=int\ drawCard()
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

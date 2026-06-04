@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Mighty
+comment0.text=\r\nA\ class\ Mighty\ has\ been\ defined\ to\ create\ m1\ and\ m2\ as\ mighty\ numbers\ from\ integers\ n1\ and\ n2.\r\nm1\ will\ become\ mighty\ by\ placing\ the\ eventual\ sum\ of\ digits\ of\ n2\ at\ the\ end\ of\ n1.\r\nm2\ will\ become\ mighty\ by\ placing\ the\ eventual\ sum\ of\ digits\ of\ n1\ at\ the\ end\ of\ n2.\r\nExample\:\r\nIf\r\nn1\ \=\ 235,\ the\ eventual\ sum\ of\ digits\ of\ n1\ \=\ 1\r\nn2\ \=\ 1061,\ the\ eventual\ sum\ of\ digits\ of\ n2\ \=\ 8\r\nThen\r\nm1\ \=\ 2358\r\nm2\ \=\ 10611\r\n\r\nThe\ class\ name\ is\:\ Mighty\r\nData\ members/instance\ variables\:\r\n\u2022n1\:\ to\ store\ first\ integer\r\n\u2022n2\:\ to\ store\ second\ integer\r\n\u2022m1\:\ to\ store\ the\ first\ mighty\ number\r\n\u2022m2\:\ to\ store\ the\ second\ mighty\ number\r\nMethods/Member\ functions\:\r\n\u2022void\ accept(\ )\t\:\ to\ initialize\ data\ members\ with\ legal\ initial\ values\r\n\u2022int\ sumofdigits(int)\:\ to\ return\ the\ eventual\ sum\ of\ digits\ x\ using\ recursive\ technique\r\n\u2022void\ calMighty(\ )\:\ to\ calculate\ mighty\ numbers\ m1\ and\ m2\ from\ inputs\r\n\u2022void\ display(\ )\:\ to\ display\ m1\ and\ m2\r\n\r\nSpecify\ the\ class\ Mighty\ giving\ details\ of\ the\ constructor\ (\ ),\ void\ accept(\ ),\ int\ sumofdigits(int),\ void\ calMighty(\ )\ and\ void\ display(\ ).\r\nDefine\ the\ main(\ )\ function\ to\ create\ an\ object\ and\ call\ the\ functions\ accordingly\ to\ enable\ the\ task.\r\n\r\n
+comment1.params=
+comment1.target=Mighty()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=x
+comment3.target=int\ sumofdigits(int)
+comment4.params=
+comment4.target=void\ calMighty()
+comment5.params=
+comment5.target=void\ display()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

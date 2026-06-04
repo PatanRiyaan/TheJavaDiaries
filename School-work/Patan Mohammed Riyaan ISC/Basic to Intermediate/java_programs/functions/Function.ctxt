@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Function
+comment0.text=\r\n\ Data\ Memebers\:\r\n\ n\ -\ to\ store\ an\ integer\ number\r\n\ r\ -\ to\ store\ an\ integer\ number\r\n\ F\ -\ to\ store\ the\ result\ of\ the\ function\ in\ DECIMAL\r\n\ \r\n\ Memeber\ Functions\r\n\ Function()\:\ Default\ constructor\r\n\ void\ readNum()\:\ to\ accept\ the\ values\ for\ 'r'\ and\ 'n';\r\n\ int(note\ the\ data\ type)\ factorial\ (int\ d)\:\ to\ find\ the\ factorial\ of\ d;\r\n\ void\ show()\:\ to\ display\ the\ value\ of\ F\ from\ the\ above\ relation\r\n\ by\ invoking\ the\ function\ int\ factorial(int)\r\n\ \r\n\ Relation\:\ F\ \=\ nCr\ \=\ n\!\ /\ (r\!\ *\ (n-r)\!)\r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (22-10-24)\r\n
+comment1.params=
+comment1.target=Function()
+comment2.params=
+comment2.target=void\ readNum()
+comment3.params=d
+comment3.target=int\ factorial(int)
+comment4.params=
+comment4.target=void\ show()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

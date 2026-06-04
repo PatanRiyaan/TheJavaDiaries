@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Rearrange
+comment0.text=\r\n\ Accept\ a\ word\ in\ Uppercase\ and\ check\ for\ the\ position\ for\ the\ first\ occurence\ of\ a\ vowel\r\n\ and\ preform\ the\ following\ operations\:\r\n\ (i)\ Wordsd\ which\ begin\ with\ a\ vowel\ are\ concatinated\ with\ "Y"\r\n\ e.g,\ EUROPE,\ EUROPEY\r\n\ (ii)Words\ that\ contain\ a\ vowel\ in\ between\ should\ have\ the\ first\ part\ from\ the\ positon\ of\ the\ vowels\r\n\ till\ the\ end,\ followed\ by\ the\ part\ of\ the\ string\ from\ beginning\ till\ position\ of\ the\ vowel\ and\ is\r\n\ concatinated\ with\ "C".\ ForexAMPLE\:\ PROJECT\ \=>\ OJECTPRC\r\n\ (iii)\ word\ that\ DO\ NOT\ contain\ a\ vowel\ are\ concatinated\ with\ N.\ e.g.,\ SKY\ \=>\ SKYN\r\n\ \r\n\ Define\ a\ class\ Rearrange\ using\ the\ descritpions\ of\ the\ data\ memebers\ and\ memeber\ functions\r\n\ Class\ Name\:\ Rearrange\r\n\ Data\ Members/Instance\ Variables\:\r\n\ Txt\:\ string\ to\ store\ a\ word.\r\n\ Cxt\:\ string\ to\ store\ the\ rearranged\ word\r\n\ len\:\ Integer\ to\ store\ length\ of\ the\ word.\r\n\ Memeber\ Functions/\ Methods\:\r\n\ Rearrange()\:\ A\ default\ constructor\ to\ initialise\ the\ instance\ varibales\r\n\ void\ readword()\:\ to\ accept\ the\ word\ in\ Txt\ in\ Upper\ Case\r\n\ void\ convert()\:\ converts\ the\ word\ into\ its\ changed\ form\ accd,\ to\ the\ rules\ i,\ ii,\ iii\r\n\ and\ stores\ it\ in\ string\ Cxt.\r\n\ void\ display()\:\ to\ print\ original\ and\ the\ changed\ word.'\r\n\ \r\n\ Specify\ the\ class\ Rearrange()\ giving\ the\ details\ of\ the\ constructor,\ functions\ void\ readword(),\ void\r\n\ convert(),\ and\ void\ display().\ Write\ a\ main()\ function\ to\ create\ an\ object\ and\ call\ the\ functions\r\n\ [ISC\:\ 2010]\r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (04-11-24)\r\n
+comment1.params=
+comment1.target=Rearrange()
+comment2.params=
+comment2.target=void\ readword()
+comment3.params=
+comment3.target=void\ convert()
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

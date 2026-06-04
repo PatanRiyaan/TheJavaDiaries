@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Fibonacci
+comment1.params=n
+comment1.target=int\ fibo(int)
+comment2.params=n
+comment2.target=java.lang.String\ fibos(int)
+comment3.params=
+comment3.target=void\ hex()
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=QuizCompetition
+comment1.params=answers\ sc
+comment1.target=void\ inputAnswers(java.lang.String[][],\ java.util.Scanner)
+comment2.params=key\ sc
+comment2.target=void\ inputKey(java.lang.String[],\ java.util.Scanner)
+comment3.params=answers\ key
+comment3.target=int[]\ calculateScores(java.lang.String[][],\ java.lang.String[])
+comment4.params=scores
+comment4.target=void\ displayScores(int[])
+comment5.params=scores
+comment5.target=void\ displayHighest(int[])
+comment6.params=args
+comment6.target=void\ main(java.lang.String[])
+numComments=7

@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=JoinArray
+comment0.text=\r\nA\ class\ JoinArray\ has\ been\ defined\ to\ join\ two\ arrays\ of\ integer\ elements.\ \r\nThe\ new\ array\ should\ contain\:\r\nElements\ of\ the\ second\ array\ from\ a\ specified\ index\ to\ the\ end\r\nFollowed\ by\ elements\ of\ the\ first\ array\ from\ the\ start\ to\ a\ specified\ index\r\nExample\:Array1\:\ [9,\ 7,\ 4]Array2\:\ [6,\ 3,\ 8,\ 4,\ 6,\ 7,\ 9]Resultant\ Array\:\ [8,\ 4,\ 6,\ 7,\ 9,\ 9,\ 7,\ 4]\r\nClass\ name\:\ JoinArray\r\nData\ members/instance\ variables\:\r\narr[]\:\ integer\ array\r\nsize\:\ integer\ to\ store\ the\ size\ of\ the\ array\r\nMember\ functions/methods\:\r\nJoinArray(int\ s)\:\ parameterized\ constructor\ to\ initialize\ size\ \=\ s\r\nvoid\ accept()\:\ to\ input\ the\ elements\ of\ the\ array\r\nJoinArray\ attach(JoinArray\ P,\ JoinArray\ Q)\:\ to\ return\ the\ resultant\ array\ after\ combining\ arrays\ P\ and\ Q\r\nvoid\ display()\:\ to\ display\ the\ array\ elements\r\nTask\:Specify\ the\ class\ JoinArray\ giving\ details\ of\ the\ constructor,\ accept(),\ attach(),\ and\ display().\r\nDefine\ the\ main()\ function\ to\ create\ objects\ and\ call\ the\ functions\ accordingly.
+comment1.params=s
+comment1.target=JoinArray(int)
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=P\ Q
+comment3.target=JoinArray\ attach(JoinArray,\ JoinArray)
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

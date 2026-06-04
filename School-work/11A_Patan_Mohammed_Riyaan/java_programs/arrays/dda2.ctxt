@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=dda2
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ dda2\ here.\r\nWirte\ a\ java\ program\ to\ perform\ the\ following\:\r\ni)\ Accept\ a\ day\ number\ and\ the\ year,\ display\ the\ date\ in\ DD/MM/YY\r\n\ \ e.g.,\ 64\ year\ \=\ 2023,\ date\:\ March\ 04\ 2023\r\n\ \ e.g.,\ 365,\ year\ 2020,\ date\:\ 30th\ Dec,\ 2020\r\n\ \ a.\ check\ if\ leap\ year\r\n\ \ b.\ two\ aray,\ days\ of\ the\ month,\ and\ month\ array\r\n\ \ Accept\ no.\ of\ days\ and\ give\ the\ date\ of\ the\ next\ n\ days,\ months\ etc.\r\n\ \ \r\n\ ii)Accept\ two\ strings.\ Sort\ the\ characters\ in\ the\ strings\ repsectiely,\ and\ check\ if\ they\ are\ ANAGRAM\r\n\ An\ anagram\ is\ a\ word\ that\ can\ form\ length\ should\ be\ same\r\n\ e.g.,\ S1\ \=\ TAB\ -\ unsorted\ -\ ABT\r\n\ \ \ \ \ \ \ S2\ \=\ BAT\ -\ unsorted\ -\ ABT\r\n\ \ \ \ \ \ \ \r\n\ iii)\ Accepta\ sentence\ and\ check\ find\ and\ print\ the\ characters\ that\ are\ repeating\ successively,\ ignore\ space;\r\n\ succeeding,\ c,\ e\ repeating\ successively\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (29.08.24)\r\n
+comment1.params=
+comment1.target=void\ successive()
+comment2.params=
+comment2.target=void\ anargam()
+comment3.params=
+comment3.target=void\ calender()
+numComments=4

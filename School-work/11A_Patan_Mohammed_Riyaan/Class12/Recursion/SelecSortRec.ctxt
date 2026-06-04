@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=SelecSortRec
+comment1.params=
+comment1.target=int\ minVal()
+comment2.params=min\ i
+comment2.target=int\ minPos(int,\ int)
+comment3.params=i
+comment3.target=void\ selecsort(int)
+comment3.text=\r\n\ j\ \=\ i+1;\r\n\ \ \ \ if(j\ <\ arr.length){\r\n\ \ \ \ if(arr[min]\ >\ arr[j]){\r\n\ \ \ \ return\ selecsort(t,\ j,\ i,\ j++);\r\n\ \ \ \ }\r\n\ \ \ \ }\r\n
+comment4.params=
+comment4.target=void\ display()
+numComments=5

@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Shelf
+comment0.text=\r\nQuestion\ 9\r\nShelf\ is\ a\ kind\ of\ data\ structure\ which\ can\ store\ elements\ with\ the\ restriction\ that\ an\ element\r\ncan\ be\ added\ from\ the\ rear\ end\ and\ removed\ from\ the\ front\ end\ only.\r\nThe\ details\ of\ the\ class\ Shelf\ are\ given\ below\:\r\nClass\ name\ \:\ Shelf\r\nData\ members/instance\ variables\:\r\nele[\ ]\ \:\ array\ to\ hold\ decimal\ numbers\r\nlim\ \:\ maximum\ limit\ of\ the\ shelf\r\nfront\ \:\ to\ point\ the\ index\ of\ the\ front\ end\r\nrear\ \:\ to\ point\ the\ index\ of\ the\ rear\ end\r\nMethods\ /\ Member\ functions\:\r\nShelf(int\ n\ )\ \:\ constructor\ to\ initialize\ lim\=n,\ front\=\ 0\ and\r\nrear\=0\r\nvoid\ pushVal(double\ v)\ \:\ to\ push\ decimal\ numbers\ in\ the\ shelf\ at\ the\ rear\r\nend\ if\ possible,\ otherwise\ display\ the\ message\r\n\u201C\ SHELF\ IS\ FULL\ \u201D\r\ndouble\ popVal(\ )\ \:\ to\ remove\ and\ return\ the\ decimal\ number\ from\r\nthe\ front\ end\ of\ the\ shelf\ if\ any,\ else\ returns\r\n?999.99\r\nvoid\ display(\ )\ \:\ to\ display\ the\ elements\ of\ the\ shelf\r\n
+comment1.params=n
+comment1.target=Shelf(int)
+comment2.params=v
+comment2.target=void\ pushVal(double)
+comment3.params=
+comment3.target=double\ popVal()
+comment4.params=
+comment4.target=void\ display()
+numComments=5

@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=DeQueue
+comment0.text=\r\n
+comment1.params=n
+comment1.target=DeQueue(int)
+comment2.params=v
+comment2.target=void\ pushFront(int)
+comment3.params=v
+comment3.target=void\ pushRear(int)
+comment4.params=
+comment4.target=int\ popFront()
+comment5.params=
+comment5.target=int\ popRear()
+comment6.params=
+comment6.target=void\ print()
+numComments=7

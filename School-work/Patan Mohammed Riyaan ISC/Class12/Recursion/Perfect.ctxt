@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Perfect
+comment1.params=
+comment1.target=Perfect()
+comment2.params=
+comment2.target=void\ input()
+comment3.params=i
+comment3.target=int\ sumoffactors(int)
+comment4.params=
+comment4.target=void\ isPerfect()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

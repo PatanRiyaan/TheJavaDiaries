@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=FascinatingNumber
+comment0.text=\r\n\ number\ logic.\ using\ constructors\ and\ functions\r\n\ Either\ Default/Parametersied\ Constructor;\r\n\ 1.\ Fascinating\ Number\:\ A\ fascinating\ number\ hold\ a\ property,\ such\ that\ when\ the\ number\ is\ multiplied\ by\ 1,\ 2\ and\ 3\r\n\ and\ both\ these\ products\ are\ concatenated\ with\ the\ original\ \ number,\ all\ the\ digits\ from\ one\ to\ 9\ are\ present\ exactly\ once\r\n\ regardless\ of\ the\ number\ of\ zeros.\r\n\ e.g\:\ 192,\ 219,\ 273,327,\ 1920,\ 2019\r\n\ Write\ a\ program\ to\ display\ fascinating\ numbers\ b/w\ 2\ ranges.e.g.,\ 100\ and\ 3000\r\n\ default\ constructor,\ void\ accept,\ void\ calcualte,\ and\ void\ display();\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=FascinatingNumber()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=
+comment3.target=void\ calculate()
+comment4.params=s1
+comment4.target=java.lang.String\ isFn(java.lang.String)
+comment5.params=j
+comment5.target=void\ display(int)
+comment6.params=
+comment6.target=void\ main()
+numComments=7

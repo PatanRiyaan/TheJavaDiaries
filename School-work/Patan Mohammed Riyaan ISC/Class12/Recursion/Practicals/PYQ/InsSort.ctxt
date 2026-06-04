@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=InsSort
+comment0.text=\r\nA\ class\ InsSort\ contains\ an\ array\ of\ integers\ which\ sorts\ the\ elements\ in\ a\ particular\ order.\r\nSome\ of\ the\ members\ of\ the\ class\ are\ given\ below\:\r\nClass\ name\:\ InsSort\r\nData\ members/instance\ variables\:\r\narr[]\:\ stores\ the\ array\ elements\r\nsize\:\ stores\ the\ number\ of\ elements\ in\ the\ array\r\nMethods/Member\ functions\:\r\nInsSort(int\ s)\:\ constructor\ to\ initialize\ size\ \=\ s\r\nvoid\ getArray()\:\ accepts\ the\ array\ elements\r\nvoid\ insertionSort()\:\ sorts\ the\ elements\ of\ the\ array\ in\ descending\ order\ using\ the\ Insertion\ Sort\ technique\r\ndouble\ find()\:\ calculates\ and\ returns\ the\ average\ of\ all\ the\ odd\ numbers\ in\ the\ array\r\nvoid\ display()\:\ displays\ the\ elements\ of\ the\ array\ in\ a\ sorted\ order\ along\ with\ the\ average\ of\ all\ the\ odd\ numbers\ \r\nin\ the\ array\ by\ invoking\ the\ function\ find()\ with\ an\ appropriate\ message\r\nSpecify\ the\ class\ InsSort\ giving\ details\ of\ the\ constructor(),\ void\ getArray(),\ void\ insertionSort(),\ double\ find()\ and\ void\ display().\ \r\nDefine\ a\ main()\ function\ to\ create\ an\ object\ and\ call\ all\ the\ functions\ accordingly\ to\ enable\ the\ task.\r\n
+comment1.params=s
+comment1.target=InsSort(int)
+comment2.params=
+comment2.target=void\ getArray()
+comment3.params=
+comment3.target=void\ insertionSort()
+comment4.params=
+comment4.target=double\ find()
+comment5.params=
+comment5.target=void\ display()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

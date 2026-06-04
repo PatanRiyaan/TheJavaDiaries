@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Holder
+comment0.text=\r\nHolder\ is\ a\ kind\ of\ data\ structure\ which\ can\ store\ elements\ with\ the\ restriction\ that\ an\ element\ \r\ncan\ be\ added\ from\ the\ rear\ end\ and\ removed\ from\ the\ front\ end\ only.\r\n\r\nClass\ name\:\ Holder\r\n\r\nData\ members/instance\ variables\:\r\nq[]\:\ array\ to\ hold\ integers\r\ncap\:\ maximum\ capacity\ of\ the\ holder\r\nfront\:\ to\ point\ the\ index\ of\ the\ front\ end\r\nrear\:\ to\ point\ the\ index\ of\ the\ rear\ end\r\n\r\nMethods/Member\ functions\:\r\nHolder(int\ n)\:\ constructor\ to\ initialize\ cap\ \=\ n,\ front\ \=\ 0\ and\ rear\ \=\ 0\r\nvoid\ addInt(int\ v)\:\ to\ add\ integers\ in\ the\ holder\ at\ the\ rear\ end\ if\ possible,\ otherwise\ display\ the\ message\ "HOLDER\ IS\ FULL"\r\nint\ removeInt()\:\ removes\ and\ returns\ the\ integers\ from\ the\ front\ end\ of\ the\ holder\ if\ any,\ else\ returns\ -999\r\nvoid\ show()\:\ displays\ the\ elements\ of\ the\ holder\r\n\r\n(i)\ Specify\ the\ class\ Holder\ giving\ details\ of\ the\ function\ void\ addInt(int)\ and\ int\ removeInt().\ \r\nAssume\ that\ the\ other\ functions\ have\ been\ defined.\r\n
+comment1.params=n
+comment1.target=Holder(int)
+comment2.params=v
+comment2.target=void\ addInt(int)
+comment3.params=
+comment3.target=int\ removeInt()
+comment4.params=
+comment4.target=void\ show()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

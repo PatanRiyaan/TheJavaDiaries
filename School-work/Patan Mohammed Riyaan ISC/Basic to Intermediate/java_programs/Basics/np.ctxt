@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=np
+comment0.text=\r\n\ 1>\ s\ \=\ 1\ -\ 4\ +\ 9\ -\ 16\ +\ ...\ to\ n\ terms\r\n\ logic\:\ if(n\ %\ 2\ \=\=0)\ add\ -\ else\ add\ +,\r\n\r\n2>\ s\ \=\ 1+\ 1+2\ +\ 1+2+3\ +\ 1+2+3+4\ +\ n\ temrs\r\n\r\n3>\ Sum\ of\ the\ odd\ digits;\r\n\ @author\ (Patan\ Mohammed\ Riyaan,\ Class\ 11A)\r\n\ @version\ (27.6.24)\r\n
+comment1.params=
+comment1.target=int\ pattern()
+comment2.params=
+comment2.target=int\ pattern1()
+comment3.params=
+comment3.target=int\ digits()
+comment4.params=
+comment4.target=void\ main()
+numComments=5

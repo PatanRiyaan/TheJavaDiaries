@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=VowelWord
+comment0.text=\r\n\ Design\ a\ class\ VowelWordvto\ accept\ a\ sentence\ and\ calculate\ the\ frequency\ of\ words\ that\ begin\ with\ a\ vowel.\ The\ words\ in\ the\ input\ string\ are\ seperated\ by\ a\ single\ blank\ space\ and\ terminated\ by\ a\ fullstop.\r\n\ Class\ name\:\ VowelWord\r\n\ Data\ memebrs/\ instance\ variables\:\ \r\n\ str\:\ to\ store\ a\ sentence\r\n\ freq\:\ store\ the\ frequency\ of\ the\ words\ beginning\ with\ a\ vowel\r\n\ Member\ Functions\:\r\n\ VowelWord()\:\ constructor\ to\ initalise\ data\ members\ to\ legal\ initial\ value;\r\n\ void\ readstr()\:\ to\ accpet\ a\ sentence\r\n\ void\ freq_vowel()\:\ counts\ the\ frequency\ of\ the\ words\ that\ begin\ with\ a\ vowel\r\n\ void\ display()\:\ to\ diplay\ the\ original\ string\ and\ the\ frequency\ of\ the\ words\ that\ begin\ with\ a\ vowel.\r\n\ \r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=VowelWord()
+comment2.params=
+comment2.target=void\ readstr()
+comment3.params=
+comment3.target=void\ freq_vowel()
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

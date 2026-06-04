@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Equindicies
+comment0.text=\r\nWrite\ a\ program\ to\ declare\ a\ single-dimensional\ array\ A[]\ of\ size\ L,\ where\ L\ is\ an\ integer\ greater\ than\ or\ equal\ to\ 3\ \r\nand\ less\ than\ or\ equal\ to\ 50.\ Allow\ the\ user\ to\ input\ integers\ into\ this\ array.\ Display\ an\ appropriate\ error\ message\ for\ an\ invalid\ input.\r\nPerform\ the\ following\ tasks\ on\ the\ array\:\r\na)\ Display\ the\ array.\r\nb)\ Find\ and\ print\ all\ equilibrium\ indices\ in\ increasing\ order.\ \r\nAn\ index\ i\ (0-based)\ is\ called\ an\ equilibrium\ index\ if\ the\ sum\ of\ elements\ on\ its\ left\ equals\ the\ sum\ of\ elements\ on\ its\ right.\r\nc)\ If\ no\ equilibrium\ index\ exists,\ display\ an\ appropriate\ message.\r\n\r\nTest\ your\ program\ with\ the\ following\ data\ and\ some\ random\ data\:\r\n\r\nExample\ 1\r\nINPUT\:\r\nL\ \=\ 7\r\nArray\ Elements\:\ 2,\ 3,\ -1,\ 8,\ 4,\ -2,\ 2\r\nOUTPUT\:\r\nArray\:\ 2,\ 3,\ -1,\ 8,\ 4,\ -2,\ 2\r\nEquilibrium\ Indices\:\ 3\r\n\r\nExample\ 2\r\nINPUT\:\r\nL\ \=\ 5\r\nArray\ Elements\:\ 0,\ -7,\ 3,\ -2,\ 6\r\nOUTPUT\:\r\nArray\:\ 0,\ -7,\ 3,\ -2,\ 6\r\nEquilibrium\ Indices\:\ 0\r\n\r\nExample\ 3\r\nINPUT\:\r\nL\ \=\ 6\r\nArray\ Elements\:\ 1,\ 2,\ 3,\ 4,\ 5,\ 6\r\nOUTPUT\:\r\nArray\:\ 1,\ 2,\ 3,\ 4,\ 5,\ 6\r\nEquilibrium\ Indices\:\ NIL\r\n\r\nExample\ 4\r\nINPUT\:\r\nL\ \=\ 7\r\nArray\ Elements\:\ -7,\ 1,\ 5,\ 2,\ -4,\ 3,\ 0\r\nOUTPUT\:\r\nArray\:\ -7,\ 1,\ 5,\ 2,\ -4,\ 3,\ 0\r\nEquilibrium\ Indices\:\ 3,\ 6\r\n\r\nExample\ 5\r\nINPUT\:\r\nL\ \=\ 2\r\nOUTPUT\:\r\nINVALID\ INPUT\r\n
+comment1.params=l
+comment1.target=Equindicies(int)
+comment2.params=
+comment2.target=void\ insEle()
+comment3.params=
+comment3.target=void\ prtA()
+comment4.params=
+comment4.target=int\ totSum()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

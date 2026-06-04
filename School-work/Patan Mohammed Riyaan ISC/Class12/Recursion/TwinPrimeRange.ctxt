@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=TwinPrimeRange
+comment0.text=\r\nWrite\ a\ program\ to\ display\ the\ twin\ prime\ numbers\ between\ two\ limits.\r\nAccept\ two\ limits\r\nPn+1\ -\ Pn\ \=\ 2\r\n
+comment1.params=n\ c
+comment1.target=boolean\ isPrime(int,\ int)
+comment2.params=number
+comment2.target=boolean\ isPrimeNumber(int)
+comment3.params=lower\ upper
+comment3.target=void\ findTwinPrimes(int,\ int)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

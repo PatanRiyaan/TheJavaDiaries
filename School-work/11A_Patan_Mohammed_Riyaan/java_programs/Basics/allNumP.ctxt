@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=allNumP
+comment0.text=\r\n\ 1.\ Prime\ Adam\:\ e.g.\ 13^2\ \=\ 169,\ reverse\ of\ 13\ \=\ 31\ whose\ sq\ \=\ 961\ therefore\ sqof\ 13\ \=\ reverse\ of\ sq\ of\ 31.\r\n\ 2.\ GoldBach\:\ e.g.,\ Odd\ prime\ numbers\ which\ get\ addedd\ to\ give\ the\ even\ number,\ e.g.,\ 8\ \=\ 5\ +\ 3;\r\n\ 3.\ Circular\ Prime\:\ e.g,\ 131\ \=>\ 311,\ 113\ which\ are\ all\ prime\!\r\n\ 4.\ Prime\ and\ EMIRP\:\ is\ Prime(),\ \r\n\ 5.\ Happy\ Number\:\ \r\n\ 6.\ Automorphic\ number\:\r\n\ 7.\ Disarim\ Number\:\r\n\ 8.\ Unique\ Number\r\n\ 9.\ Special\ NumberEulix\ Algorithm\ to\ find\ GCD\ or\ HCF\r\n\ 10.\ Palindrome\r\n\ 11.\ PrimePalindrome\r\n\ 12.\ Consecutive\ Numbers\r\n\ 13.Twin\ prime\ Number\r\n\ 14.\ Deficinet,\ Abundant,\ Perfect\ Number\r\n\ 15.\ Fibonacci\ Series\r\n\ 16.\ Mersenne\ and\ Double\ Mersenne\ Number\r\n\ 17.\ Evil\ Number\r\n\ \r\n\ SERIES\:\r\n\ 1.\ 0,7,26,63...n\r\n\ 2.\ 12,\ 123,\ 1234\ ...n\r\n\ 3.\ 1\ +\ 9\ +\ 28\ ...\ n\r\n\ 4.\ 0.3\ \=\ 3/10\ 0.33\ 33/100\r\n\ 5.\ s\ \=\ 1\ -\ 4\ +\ 9\ -\ 16\ +\ ...\ to\ n\ terms\r\n\ 6.\ s\ \=\ 1+\ 1+2\ +\ 1+2+3\ +\ 1+2+3+4\ +\ n\ terms\r\n\ 7.\ Sum\ of\ the\ odd\ digits;\r\n\ \r\n\ Pattern\:\r\n\ \r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (15.07.24)\r\n
+comment1.params=n
+comment1.target=boolean\ isPrime(int)
+comment2.params=n
+comment2.target=boolean\ isAdam(int)
+comment3.params=n
+comment3.target=int\ rev(int)
+comment4.params=u\ l
+comment4.target=void\ isPrimeAdam(int,\ int)
+comment5.params=n
+comment5.target=boolean\ isGoldBach(int)
+comment6.params=n
+comment6.target=void\ cpn(int)
+numComments=7

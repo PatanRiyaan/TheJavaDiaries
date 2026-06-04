@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=DDA
+comment0.text=\r\n\ Q1\:\ Write\ a\ java\ program\ to\ accept\ students\ name\ and\ total\ marks\ obtained\ in\ 2\ SDA's,\ for\ 15\ students\ in\ a\ class.\ \r\n\ Sort\ the\ array\ based\ on\ total\ marks\ in\ ascending\ order\ using\ "Bubble\ Sort"\ and\ print\ teh\ details\ before\ sorting\ and\ after\ sorting.\r\n\ Also\ print\ the\ student'\ name\ who\ got\ the\ highest\ mark;\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=void\ main()
+numComments=2

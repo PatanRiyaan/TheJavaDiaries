@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=CirQueue
+comment0.text=\r\nQuestion\ 9\r\nA\ circular\ queue\ is\ a\ linear\ data\ structure\ that\ allows\ data\ insertion\ at\ the\ rear\ and\ removal\r\nfrom\ the\ front,\ with\ the\ rear\ end\ connected\ to\ the\ front\ end\ forming\ a\ circular\ arrangement.\r\nThe\ details\ of\ the\ members\ of\ the\ class\ are\ given\ below\:\r\nClass\ name\ \:\ CirQueue\r\nData\ members/instance\r\nvariables\:\r\nQ[\ ]\ \:\ array\ to\ hold\ integer\ values\r\ncap\ \:\ maximum\ capacity\ of\ the\ circular\ queue\r\nfront\ \:\ to\ point\ the\ index\ of\ the\ front\r\nrear\ \:\ to\ point\ the\ index\ of\ the\ rear\r\nMethods/Member\ functions\:\r\nCirQueue(int\ n)\ \:\ constructor\ to\ initialise\ cap\ \=\ n,\ front\ \=\ 0\ and\r\nrear\ \=\ 0\r\nvoid\ push(int\ v)\ \:\ to\ add\ integers\ from\ the\ rear\ index\ if\r\npossible\ else\ display\ the\ message\ "QUEUE\r\nIS\ FULL"\r\nint\ remove(\ )\ \:\ to\ remove\ and\ return\ the\ integer\ from\ front\r\nif\ any,\ else\ return\ ?999\r\nvoid\ print(\ )\ \:\ to\ display\ the\ elements\ of\ the\ circular\ queue\r\nin\ the\ order\ of\ front\ to\ rear\r\n(i)\ Specify\ the\ class\ CirQueue\ giving\ the\ details\ of\ the\ functions\ void\ push(int)\ and\ int\r\nremove(\ ).\ Assume\ that\ the\ other\ functions\ have\ been\ defined.\r\nThe\ main(\ )\ function\ and\ algorithm\ need\ NOT\ be\ written.\r\n[4]\r\n(ii)\ State\ one\ application\ of\ a\ circular\ queue.\r\n
+comment1.params=n
+comment1.target=CirQueue(int)
+comment2.params=v
+comment2.target=void\ push(int)
+comment3.params=
+comment3.target=int\ remove()
+comment4.params=
+comment4.target=void\ print()
+numComments=5

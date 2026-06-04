@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=TriangularNumber
+comment0.text=\r\n\ 2.\ Triangular\ Number\:\ If\ the\ number\ is\ formed\ by\ adition\ of\ consecutive\ integers.\r\n\ e.g,\ 1+2\ \=\ 3,\ 1+2+3\ \=\ 6;1+2+3+4\ \=\ 10;\ 1+2+3+4+5\ \=\ 15;\ \r\n\ 3,\ 6,\ 10,\ 15\r\n\ Wite\ a\ program\ to\ display\ all\ the\ triangualr\ numbers\ from\ 3\ to\ n...\ n\ -\ input\ from\ the\ user\r\n\ Armstong\ -\ like\ Numbers\:\ \ is\ very\ important\ for\ boards,\ tricky\r\n\ default\ constructor,\ void\ accept,\ void\ calcualte,\ and\ void\ display();\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=TriangularNumber()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=n
+comment3.target=void\ findConsecutive(int)
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

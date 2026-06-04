@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Exchange
+comment0.text=\r\n\ Class\ Exchange\ accepts\ a\ sentence,\ and\ interchange\ the\ first\ alphabet\ with\ the\ \r\n\ last\ alphabet,\ for\ each\ word\ in\ the\ sentence\r\n\ excpet\ for\ a\ single\ letter\ word.\r\n\ the\ words\ in\ the\ sentence\ are\ seperated\ by\ a\ single\ blankspace\ and\ terminated\ by\ a\ \r\n\ fullstop.\r\n\ classname\:\ Exchange\r\n\ data-members\:\ \r\n\ sent\:\ to\ store\ the\ sentence\ [String]\r\n\ rev\:\ to\ store\ the\ new\ sentence\r\n\ size[int]\:\ to\ store\ the\ length\ of\ the\ sentence.\r\n\ member-function\:\r\n\ Exchange()\:\ default\ constructor\r\n\ void\ readsentence()\:\ to\ input\ or\ read\ the\ sentence\r\n\ void\ 'e'xchange\:\ to\ exchange\ the\ first\ alphabet\ wih\ the\ last\ for\ each\ word.\r\n\ void\ display\:\ to\ display\ the\ original\ &\ modified\ sentence.\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Exchange()
+comment2.params=
+comment2.target=void\ readSentence()
+comment3.params=
+comment3.target=void\ exchange()
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

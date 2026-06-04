@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=TowerOfHanoi
+comment1.params=
+comment1.target=void\ iterations()
+comment1.text=\r\n\ Rule\ 01\:\ Take\ the\ disc\ from\ the\ top\ only\ oen\ at\ a\ time\r\n\ Rules\ 02\:\r\n
+numComments=2

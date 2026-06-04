@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=classIO
+comment0.text=\r\n\ INPUT\:\ IS\ IT\ RAINING?\ YOU\ MAY\ GET\ WET\ IF\ IT\ IS\ RAINING\r\n\ OUTPUT\:\ IS\ IT\ RAINING?\ \r\n\ YOU\ MAY\ GET\ WET\ IF\ IT\ IS\ RAINING\r\n\ cOMMON\ wORDS\ \ \ \ fREQUENCY\r\n\ IS\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 2\r\n\ IT\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 2\r\n\ RAINING\ \ \ \ \ \ \ \ \ \ 2\r\n\ Accept\ two\ sentences.\ A\ pragraph\ can\ be\ terminated\ by\ ?\ .\ \!\r\n\ Check\ for\ the\ validty\ of\ the\ accepted\ paragraph\ for\ the\ number\ of\ sentences\ and\ for\ the\ terminating\ of\ characters.\r\n\ Seperate\ the\ two\ sentences\ from\ the\ paragraphgs\ and\ find\ the\ common\ words\ in\ the\ sentences\ with\ their\ frequency.\r\n\ Display\ the\ both\ the\ sentences\ with\ their\ common\ words\ and\ thier\ frequency.\r\n
+comment1.params=
+comment1.target=classIO()
+comment2.params=str2
+comment2.target=int\ calcpos(java.lang.String)
+comment3.params=
+comment3.target=void\ input()
+comment4.params=
+comment4.target=void\ freq()
+numComments=5

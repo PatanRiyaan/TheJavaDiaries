@@ -1,0 +1,35 @@
+#BlueJ class context
+comment0.target=LinkedList
+comment0.text=\r\nA\ list\ consists\ of\ two\ fields,\ namely\:\ Data\ and\ Link\r\nNote\:\ A\ single\ list\ in\ a\ linked\ list\ structure\ is\ called\ a\ node.\r\nAn\ object\ is\ used\ to\ refer\ to\ the\ starting\ point\ of\ the\ completed\ list.\ \r\ne.g.\ if\ 'Start'\ is\ an\ object\ pointing\ towards\ the\ start\ of\ the\ list,\ then\ Start.(Data)\ is\ used\ to\ operate\ the\ data\ field.\r\nStart.Link\ finds\ the\ location\ of\ the\ next\ data.\ Note\ Data,\ Start,\ Link\ are\ just\ names,\ based\ on\ the\ question\ they\ can\ change.\r\nNote\:\ the\ Data\ and\ Link\ of\ a\ List\ can\ NEVER\ be\ used\ unless\ it\ is\ REFERRED\ to\ with\ an\ OBJECT.\ \r\nThe\ tail\ of\ List\ or\ end\ of\ the\ List\ structure\ is\ such\ that\ the\ last\ list's\ Link\ is\ set\ to\ NULL.\r\n\r\n(1)\ Traversing\ the\ List\r\n->\ Begin\ with\ the\ first\ list\ by\ using\ its\ reference\ from\ <name>,\ say\ Start,\ object\r\n->\ Next\ using\ the\ object,\ go\ to\ the\ next\ link\ usnless\ thelast\ link\ is\ pointing\ to\ NULL.\r\nNote\:\ Traversal\ is\ possible\ in\ 'forward\ direction\ only'\ for\ a\ SINGLE\ LINKED\ LIST.\ That\ is,\ each\ list\ only\ processes\ the\ link\r\ninformation\ of\ teh\ nest\ list\ but\ not\ hte\ previous\ list.\ Hence\ the\ name\ Single\ Linked\ List.\r\n----\r\nNote\:\ If\ the\ first\ list\ is\ not\ refeered\ to\ any\ object\ then\ we\ may\ not\ be\ able\ to\ find\ out\ the\ location\ of\ the\ starting\ point\ in\ the\ memory\r\n\r\nInsertion,\ Deletion,\ Reversal,\ Extracting\ an\ Element\ or\ a\ sublist,\ checking\ emptiness\r\n
+comment1.params=
+comment1.target=LinkedList()
+comment10.params=root\ x
+comment10.target=void\ extractElement(LinkedList,\ int)
+comment11.params=root\ start\ end
+comment11.target=LinkedList\ extractSublist(LinkedList,\ int,\ int)
+comment12.params=root\ catchele
+comment12.target=int\ count(LinkedList,\ int)
+comment13.params=start\ x
+comment13.target=void\ split(LinkedList,\ int)
+comment14.params=start
+comment14.target=void\ merge(LinkedList)
+comment2.params=
+comment2.target=void\ createAList()
+comment3.params=root\ x
+comment3.target=void\ prepend(LinkedList,\ int)
+comment4.params=root\ x
+comment4.target=void\ append(LinkedList,\ int)
+comment5.params=root\ Data\ Loc
+comment5.target=void\ middle(LinkedList,\ int,\ int)
+comment5.text=\r\n\ \ \ \ root\ \=\ ptr\ ->|2|-->|3|-->|4|-->|6|-->|7|-->null\ \r\n\ \ \ \ Loc\ \=\ 3,\ location\ of\ node\ 6\r\n\ \ \ \ Iteration\ 1\:\ root->|2|-->[ptr->|3|]-->|4|-->|6|-->|7|-->null\ (i\ \=\ 1\ <\ 3)\ i++\r\n\ \ \ \ Iteration\ 2\:\ root->|2|-->|3|-->[ptr->|4|]-->|6|-->|7|-->null\ (i\ \=\ 2\ <\ 3)\ i++\r\n\ \ \ \ Iteration\ fails\:\ root->|2|-->ptr->|3|-->|4|-->[ptr->|6|]-->|7|-->null\ because\ i\ \=\ 3\ <\ 3\ is\ false\r\n\ \ \ \ Now\ we\ need\ to\ insert\ the\ temp\ node\ at\ position\ 3,\ while\ pointer\ points\ at\ 2;\r\n\ \ \ \ in\ the\ original\ linked\ list,\ we\ see\ that\ when\ data\ 5\ is\ put\ after\ 4,\ then\ 6\ becomes\ its\ immediate\ next\ neighbour.\r\n\ \ \ \ so,\ temp.next\ must\ point\ to\ the\ then\ next\ neighbour\ of\ data\ 4,\ i.e.,\ 6\r\n\ \ \ \ i.e.,\ temp.next\ \=\ ptr.next;\ \=\ 6\r\n
+comment6.params=root\ n
+comment6.target=void\ delete(LinkedList,\ int)
+comment6.text=\r\n\ \ \ \ root\ \=\ [ptr->|2|]-->|3|-->|4|-->|6|-->|7|-->null\ \r\n\ \ \ \ lets\ say\ I\ want\ to\ delete\ element\ 4\r\n\ \ \ \ so\ my\ first\ step\ would\ be\ to\ point\ to\ 4;\r\n\ \ \ \ or\ what\ I\ could\ do\ is\ when\ ptr\ reaches\ 3\ I\ can\ point\ the\ next\ to\ null,\ so\ it\ cuts\ off\ 4,\ 6,\ 7\r\n\ \ \ \ lets\ say\ we\ have\ another\ pointer\ ptr1\ which\ points\ to\ 4\ as\ soons\ as\ we\ land\ on\ 3.\r\n\r\n\ \ \ \ So\ at\ the\ end\ of\ the\ loop\ ptr\ points\ at\ 3\ while\ ptr1\ points\ at\ 4.\r\n\ \ \ \ then\ ptr1.next\ points\ at\ 6;\ therefore\ ptr.next\ \=\ ptr1.next\ that\ is\ 3\ points\ to\ 6\r\n\ \ \ \ next,\ I\ can\ ask\ 6\ to\ take\ the\ place\ of\ 4;\r\n\ \ \ \ here\ ptr\ \=\ prevptr\ in\ code,\ and\ ptr1\ \=\ ptr\ in\ code;\r\n
+comment7.params=root\ ptr1
+comment7.target=void\ reversal(LinkedList,\ LinkedList)
+comment7.text=\r\n\ \ \ \ ok,\ we\ need\ 3\ pointers\ namely\ curr\ {current\ node},\ prev\ {previous\ node},\ and\ next\ {next\ node}\r\n\ \ \ \ while\ prev\ and\ next\ point\ to\ null,\ curr\ points\ to\ root.\r\n\ \ \ \ Idea\ is\ one\ by\ one\ reverse\ the\ pointers.\ The\ data\ says\ in\ the\ same\ position\ just\ changing\ the\ direction\r\n\ \ \ \ [curr\ \=\ root\ ->1]->2->3->null\ TO\ prev->3->2->1->null\r\n\ \ \ \ the\r\n\ \ \ \ (1)\ next\ \=\ curr.Next\ \=\ 2;\ 1\ ->\ curr.Next\ \=\ prev\ \=\ null;\ \r\n\ \ \ \ prev\ \=\ curr\ \ \=\ 1;\ curr\ \=\ next\ \=\ 2\r\n\ \ \ \ [curr\ \=\ root\ ->1]->2->3->null\ \=>\ curr\ {before\ change}\ \=\ 1\ ->\ curr.Next\ \=\ prev\ \=\ null;\ then\ curr\ \=\ next\ \=\ 2\r\n\r\n\ \ \ \ (2)\ next\ \=\ curr.Next\ \=\ 3;\ 2->\ curr.Next\ \=\ prev\ \=\ 1;\r\n\ \ \ \ prev\ \=\ curr\ \=\ 2;\ curr\ \=\ next\ \=\ 3;\r\n\ \ \ \ next\ \=\ 3;\ curr.Next\ \=\ prev\ \=\ 1\ \=>\ curr\ {before\ change}\ \=\ 2\ ->\ 1\ \=\ curr.Next\ \=\ prev;\ then\ curr\ {modified}\ \=\ next\ \=\ 3\r\n\r\n\ \ \ \ (4)\ next\ \=\ curr.Next\ \=\ null;\ 3\ ->\ curr.Next\ \=\ prev\ \=\ 2;\r\n\ \ \ \ prev\ \=\ curr\ \=\ 3;\ curr\ \=\ next\ \=\ null;\r\n\ \ \ \ next\ \=\ null;\ curr{before\ modifying}\ \=\ 3\ ->\ curr.Next\ {supposed\ to\ be\ null}\ \=\ prev\ \=\ 2;\ \r\n\ \ \ \ prev\ \=\ curr\ \=\ 3;\ curr\ {modified}\ \=\ next\ \=\ null\r\n\ \ \ \ loop\ stops.\r\n\ \ \ \ rott\ \=\ prev\ \=\ 3;//because\ prev\ points\ to\ the\ start\ of\ the\ reversed\ list\r\n\ \ \ \ beautiful\ method;\r\n
+comment8.params=root\ se
+comment8.target=void\ seraching(LinkedList,\ int)
+comment9.params=root
+comment9.target=void\ display(LinkedList)
+numComments=15

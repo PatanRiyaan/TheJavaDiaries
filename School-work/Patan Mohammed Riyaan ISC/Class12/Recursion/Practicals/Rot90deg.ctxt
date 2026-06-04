@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Rot90deg
+comment0.text=\r\n\ Matrix\ A\:\r\n1\ \ \ 2\ \ \ 3\r\n4\ \ \ 5\ \ \ 6\r\n7\ \ \ 8\ \ \ 9\r\nRotate\ 90\ deg\ ACW\ or\ 270\ deg\ CW\:\r\n3\ \ \ 6\ \ \ 9\r\n2\ \ \ 5\ \ \ 8\r\n1\ \ \ 4\ \ \ 7\r\nin\ 90\ deg\ CW\ or\ 270\ deg\ ACW\:\r\n7\ \ \ 4\ \ \ 1\r\n8\ \ \ 5\ \ \ 2\r\n9\ \ \ 6\ \ \ 3\r\n
+comment1.params=N
+comment1.target=Rot90deg(int)
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=
+comment3.target=void\ rotate()
+comment4.params=arr
+comment4.target=void\ print(int[][])
+comment5.params=
+comment5.target=void\ main()
+numComments=6

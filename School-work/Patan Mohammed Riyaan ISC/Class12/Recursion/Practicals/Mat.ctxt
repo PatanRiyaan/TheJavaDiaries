@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Mat
+comment0.text=\r\nWrite\ a\ program\ to\ declare\ a\ matrix\ A[][]\ of\ order\ (M\ \u00D7\ N)\ where\ \u2018M\u2019\ is\ the\ number\ of\ rows\ and\ \u2018N\u2019\ is\ the\ number\ of\ columns\ such\ that\ both\ M\ and\ N\ must\ be\ greater\ than\ 2\ and\ less\ than\ 20.\ Allow\ the\ user\ to\ input\ integers\ into\ this\ matrix.\r\n\r\nPerform\ the\ following\ tasks\ on\ the\ matrix\:\r\n(a)\ Display\ the\ input\ matrix.\r\n(b)\ Find\ the\ maximum\ and\ minimum\ value\ in\ the\ matrix\ and\ display\ them\ along\ with\ their\ position.\r\n(c)\ Sort\ the\ elements\ of\ the\ matrix\ in\ descending\ order\ using\ standard\ sorting\ technique\ and\ rearrange\ them\ in\ the\ matrix.\r\n(d)\ Output\ the\ rearranged\ matrix.\r\nTest\ your\ program\ for\ the\ following\ data\ and\ some\ random\ data\:\r\n\r\nExample\ 1\r\nINPUT\:\r\nM\ \=\ 3\r\nN\ \=\ 4\r\nENTER\ ELEMENTS\ OF\ THE\ MATRIX\:\r\n\r\n\ 8\ 7\ 9\ \ 3\r\n-2\ 0\ 4\ \ 5\r\n\ 1\ 3\ 6\ -4\r\nOUTPUT\:\r\nORIGINAL\ MATRIX\r\n\r\n\ 8\ 7\ 9\ \ 3\r\n-2\ 0\ 4\ \ 5\r\n\ 1\ 3\ 6\ -4\r\nLARGEST\ NUMBER\:\ 9\r\nROW\ \=\ 0\r\nCOLUMN\ \=\ 2\r\nSMALLEST\ NUMBER\ \=\ -4\r\nROW\ \=\ 2\r\nCOLUMN\ \=\ 3\r\nREARRANGED\ MATRIX\r\n\r\n-4\ -2\ 0\ 1\r\n\ 3\ \ 3\ 4\ 5\r\n\ 6\ \ 7\ 8\ 9\r\nExample\ 2\r\nINPUT\:\r\nM\ \=\ 3\r\nN\ \=\ 3\r\nENTER\ ELEMENTS\ OF\ THE\ MATRIX\:\r\n\r\n\ 7\ \ 9\ 3\r\n-2\ \ 4\ 5\r\n\ 1\ 16\ 4\r\nOUTPUT\:\r\nORIGINAL\ MATRIX\r\n\r\n\ 7\ \ 9\ 3\r\n-2\ \ 4\ 5\r\n\ 1\ 16\ 4\r\nLARGEST\ NUMBER\:\ 16\r\nROW\ \=\ 2\r\nCOLUMN\ \=\ 1\r\nSMALLEST\ NUMBER\:\ -2\r\nROW\ \=\ 1\r\nCOLUMN\ \=\ 0\r\nREARRANGED\ MATRIX\r\n\r\n-2\ 1\ \ 3\r\n\ 4\ 4\ \ 5\r\n\ 7\ 9\ 16\r\nExample\ 3\r\nINPUT\:\r\nM\ \=\ 3\r\nN\ \=\ 22\r\nOUTPUT\:\ SIZE\ OUT\ OF\ RANGE\r\n
+comment1.params=
+comment1.target=Mat()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Mat\r\n
+comment2.params=y
+comment2.target=int\ sampleMethod(int)
+comment2.text=\r\n\ An\ example\ of\ a\ method\ -\ replace\ this\ comment\ with\ your\ own\r\n\r\n\ @param\ \ y\ \ a\ sample\ parameter\ for\ a\ method\r\n\ @return\ \ \ \ the\ sum\ of\ x\ and\ y\r\n
+numComments=3

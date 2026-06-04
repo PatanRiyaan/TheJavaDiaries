@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Spy
+comment0.text=\r\nDesign\ a\ class\ Spy\ to\ chek\ if\ the\ number\ is\ a\ spy\ number\ or\ not.\ A\ spy\ number\ is\ a\ number\ where\ the\ sum\ of\ its\ digits\ equal\ the\ product\ of\ the\ digits.\r\nExample\:\ 1124\ \=>\ 1+1+2+4\ \=\ 8\ and\ 1*1*2*4\ \=\ 8\r\nClass\ Name\:\ Spy\r\nData\ Members\:\ num\:\ to\ store\ th\ number\r\nMember\ Methods\:\ \r\nSpy(int\ nn)\:\ initialize\ the\ data\ memeber\ num\ \=\ nn.\r\nint\ sumOfDigits(int\ i)\ returns\ the\ sum\ of\ the\ digits\ of\ num\ using\ recursive\ technique\r\nint\ prodOfDigits(int\ i)\:\ returns\ the\ product\ of\ num\ using\ recursion\r\nvoid\ check()\ checks\ whether\ the\ given\ number\ is\ a\ spy\ number\ or\ not\r\n
+comment1.params=nn
+comment1.target=Spy(int)
+comment2.params=i
+comment2.target=int\ sumOfDigits(int)
+comment3.params=i
+comment3.target=int\ prodOfDigits(int)
+comment4.params=
+comment4.target=void\ check()
+numComments=5

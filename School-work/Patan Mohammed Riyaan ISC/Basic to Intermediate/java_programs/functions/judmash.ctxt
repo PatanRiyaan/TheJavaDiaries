@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=judmash
+comment0.text=\r\n\ \ define\ a\ class\ to\ overload\ the\ method\ to\ display\ larges\ element\ of\ \r\n\ an\ array\r\n\ \r\n\ void\ perform(int\ x[])\ ->\ to\ display\ the\ largest\ element\r\n\ \r\n\ void\ perform(String\ s,char\ ch)\r\n\ if\ ch\ is\ F\ print\ the\ first\ 5\ characters\r\n\ if\ ch\ is\ L\ print\ last\ 5\ characters'\r\n\ eg\ s\="CARPENTER"\ ch\=F\r\n\ output\="CARPE"\ ch\=\:L\r\n\ output\=ENTER\r\n\ \ \ \ \r\n\ \r\n\ void\ perform(int\ n)\ \:\ to\ print\ the\ product\ of\ the\ first\ and\ last\ digits\r\n\ of\ the\ number\ \r\n\ eg\:\ n\=45326\r\n\ output\ \=\ 4x6\ \=\ 24\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (18-10-24)\r\n
+comment1.params=s
+comment1.target=java.lang.String\ rev(java.lang.String)
+comment2.params=x
+comment2.target=void\ perform(int[])
+comment3.params=s\ ch
+comment3.target=void\ perform(java.lang.String,\ char)
+comment4.params=n
+comment4.target=void\ perform(int)
+comment5.params=
+comment5.target=void\ main()
+numComments=6

@@ -1,0 +1,10 @@
+Python Basics to Advance: 
+Commands:
+1. terminal: code hello.py
+2. terminal python practice.py
+
+Functions:(Verbs)
+1. print(): prints the argument
+Arguments: input to a function to interpret it.
+Side effects: To display on the screen.
+bug: a mistake in a program.

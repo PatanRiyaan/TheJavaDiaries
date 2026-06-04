@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=random
+comment0.text=\r\n\ Question\:\ \ Generate\ Randoom\ numbers\ b/w\ 100\ and\ 150\ inclusive\ and\ exclusive\r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (1.07.24)\r\n
+comment1.params=m\ n
+comment1.target=int\ generate(int,\ int)
+comment2.params=m\ n
+comment2.target=int\ generate1(int,\ int)
+comment3.params=m\ n
+comment3.target=int\ generate2(int,\ int)
+comment4.params=m\ n
+comment4.target=int\ generate3(int,\ int)
+comment5.params=
+comment5.target=void\ main()
+numComments=6

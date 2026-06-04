@@ -1,0 +1,27 @@
+#BlueJ package file
+objectbench.height=225
+objectbench.width=1343
+package.divider.horizontal=0.6
+package.divider.vertical=0.6377171215880894
+package.editor.height=404
+package.editor.width=1256
+package.editor.x=0
+package.editor.y=0
+package.frame.height=744
+package.frame.width=1382
+package.numDependencies=0
+package.numTargets=1
+package.showExtends=true
+package.showUses=true
+readme.height=60
+readme.name=@README
+readme.width=49
+readme.x=10
+readme.y=10
+target1.height=70
+target1.name=BubbleRecursion
+target1.showInterface=false
+target1.type=ClassTarget
+target1.width=130
+target1.x=200
+target1.y=20

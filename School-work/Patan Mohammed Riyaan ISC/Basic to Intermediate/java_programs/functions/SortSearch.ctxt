@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=SortSearch
+comment0.text=\r\n\ Design\ a\ class\ SortSearch\ with\ the\ following\ details\r\n\ class\ name\:\ SortSearch\r\n\ Data\ Members\:\r\n\ int\ arr[]\ \=\ an\ integer\ array\ to\ store\ maximum\ 100\ elements\r\n\ item\ \=\ an\ integer\ to\ search\ in\ the\ arry\ arr[]\r\n\ Memeber\ Functions\:\ \r\n\ SortSearch()\:\ assign\ 0\ to\ each\ initial\ memeory\ location\ of\ the\ array\ and\ 0\ to\ item\ and\ N\r\n\ SortSearch(int\ L)\:\ assign\ L\ to\ N;\r\n\ void\ input()\:\ ;\r\n\ void\ bubbleSort()\:\ sort\ the\ array\ in\ ascending\ order\r\n\ void\ binSearch()\:\ Search\ for\ item\ in\ the\ array\ arr[]\ using\ binary\ search\r\n\ void\ dislay()\:\ To\ display\ the\ sorted\ \r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (07-11-24)\r\n
+comment1.params=
+comment1.target=SortSearch()
+comment2.params=L
+comment2.target=SortSearch(int)
+comment3.params=
+comment3.target=void\ inputData()
+comment4.params=
+comment4.target=void\ bubbleSort()
+comment5.params=
+comment5.target=void\ binSearch()
+comment6.params=
+comment6.target=void\ display()
+comment7.params=
+comment7.target=void\ main()
+numComments=8

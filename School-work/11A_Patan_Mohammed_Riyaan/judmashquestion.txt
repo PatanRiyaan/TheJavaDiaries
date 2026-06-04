@@ -1,0 +1,17 @@
+ define a class to overload the method to display larges element of 
+ * an array
+ * 
+ * void perform(int x[]) -> largest element
+ * 
+ * void perform(String s,char ch)
+ * if ch is F print the first 5 characters
+ * if ch is L print last 5 characters'
+ * eg s="CARPENTER" ch=F
+ * output="CARPE" ch=:L
+ * output=ENTER
+ *    
+ * 
+ * void perform(int n) : to print the product of the first and last digits
+ * of the number 
+ * eg: n=45326
+ * output = 4x6 = 24

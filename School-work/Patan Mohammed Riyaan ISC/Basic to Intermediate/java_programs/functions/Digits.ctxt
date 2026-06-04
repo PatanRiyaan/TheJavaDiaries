@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Digits
+comment0.text=\r\n\ 2\ types,\ 1.\ Pre-defined\ nad\ User\ defined\r\n\ Reusability\ -\ very\ importnat\ property.\r\n\ \r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Digits()
+comment2.params=nx
+comment2.target=Digits(int)
+comment3.params=
+comment3.target=void\ extraction()
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

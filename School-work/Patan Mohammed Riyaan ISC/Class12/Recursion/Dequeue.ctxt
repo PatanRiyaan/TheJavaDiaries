@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Dequeue
+comment1.params=l
+comment1.target=Dequeue(int)
+comment2.params=val
+comment2.target=void\ addrear(int)
+comment3.params=val
+comment3.target=void\ addfront(int)
+comment4.params=
+comment4.target=int\ delrear()
+comment5.params=
+comment5.target=int\ delfront()
+comment6.params=
+comment6.target=void\ display()
+comment7.params=args
+comment7.target=void\ main(java.lang.String[])
+numComments=8

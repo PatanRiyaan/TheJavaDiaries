@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=asc_pr
+comment0.text=\r\n\ WAP\ to\ accpet\ a\ word\ and\ print\ the\ characters\ of\ the\ word\ in\ ascending\ order\r\n\r\n\ @author\ (Patan\ mohammed\ Riyaan)\r\n\ @version\ (16.07.24)\r\n
+comment1.params=s
+comment1.target=java.lang.String\ asc(java.lang.String)
+numComments=2

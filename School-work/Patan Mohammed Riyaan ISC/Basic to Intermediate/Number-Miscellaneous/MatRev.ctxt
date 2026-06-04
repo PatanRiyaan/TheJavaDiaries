@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=MatRev
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ MatRev\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=mm\ nn
+comment1.target=MatRev(int,\ int)
+comment2.params=
+comment2.target=void\ fillarray()
+comment3.params=x
+comment3.target=int\ reverse(int)
+comment4.params=P
+comment4.target=void\ revMat(MatRev)
+comment5.params=
+comment5.target=void\ show()
+comment6.params=args
+comment6.target=void\ main(java.lang.String[])
+numComments=7

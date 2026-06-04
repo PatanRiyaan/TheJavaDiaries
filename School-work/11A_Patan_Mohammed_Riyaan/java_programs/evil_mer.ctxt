@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=evil_mer
+comment0.text=\r\n\ //Accept\ a\ number\ and\ check\ evil\ number\ or\ not...\r\n\ //If\ binary\ format\ has\ even\ number\ of\ 1's\r\n\ \r\n\ //\ Mersenne\ Number\ are\ those\ numbers\ whic\ are\ 1\ less\ than\ the\ power\ of\ 2\ 2^n\ -\ 1;\ Double\ Mersenne\ numbers\ are\ in\ the\ form\ 2^(2^n\ -1);\r\n\ //eg\ 1,\ 7.\ 127.\ 32767\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=n
+comment1.target=int\ binary(int)
+comment2.params=n
+comment2.target=int\ evil(int)
+comment3.params=n
+comment3.target=int\ loop(int)
+comment4.params=n
+comment4.target=int\ mersenne(int)
+numComments=5

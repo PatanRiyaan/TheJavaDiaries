@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Perni
+comment0.text=\r\nQuestion\ 6\r\nA\ class\ Perni\ has\ been\ defined\ to\ accept\ a\ positive\ integer\ in\ binary\ number\ system\ from\r\nthe\ user\ and\ display\ if\ it\ is\ a\ Pernicious\ number\ or\ not.\r\n[A\ pernicious\ number\ is\ a\ binary\ number\ that\ has\ minimum\ of\ two\ digits\ and\ has\ prime\r\nnumber\ of\ 1\u2019s\ in\ it.]\r\nExamples\:\r\n\u2022\ 101\ is\ a\ pernicious\ number\ as\ the\ number\ of\ 1\u2019s\ in\ 101\ \=\ 2\ and\ 2\ is\ prime\ number.\r\n\u2022\ 10110\ is\ a\ pernicious\ number\ as\ the\ number\ of\ 1\u2019s\ in\ 10110\ \=\ 3\ and\ 3\ is\ prime\r\nnumber.\r\n\u2022\ 1111\ is\ a\ NOT\ a\ pernicious\ number\ as\ the\ number\ of\ 1\u2019s\ in\ 1111\ \=\ 4\ and\ 4\ is\ NOT\r\na\ prime\ number.\r\nThe\ details\ of\ the\ members\ of\ the\ class\ are\ given\ below\:\r\n[10]\r\nClass\ name\ \:\ Perni\r\nData\ member/instance\r\nvariable\:\r\nnum\ \:\ to\ store\ a\ binary\ number\r\nMethods\ /\ Member\r\nfunctions\:\r\nPerni\ (\ )\ \:\ constructor\ to\ initialise\ the\ data\ member\r\nwith\ 0\r\nvoid\ accept(\ )\ \:\ to\ accept\ a\ binary\ number\ (containing\ 0\u2019s\ and\r\n1\u2019s\ only)\r\nint\ countOne(int\ k)\ \:\ to\ count\ and\ return\ the\ number\ of\ 1\u2019s\ in\ \u2018k\u2019\r\nusing\ recursive\ technique\r\nvoid\ check\ (\ )\ \:\ to\ check\ whether\ the\ given\ number\ is\ a\r\npernicious\ number\ by\ invoking\ the\ function\r\ncountOne(\ )\ and\ to\ display\ an\ appropriate\r\nmessage\r\nSpecify\ the\ class\ Perni\ giving\ the\ details\ of\ the\ constructor(\ ),\ void\ accept(\ ),int\r\ncountOne(int)\ and\ void\ check(\ ).\ Define\ a\ main(\ )\ function\ to\ create\ an\ object\ and\ call\ the\r\nfunctions\ accordingly\ to\ enable\ the\ task.\ \r\n
+comment1.params=
+comment1.target=Perni()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=k
+comment3.target=int\ countOne(int)
+comment4.params=
+comment4.target=void\ check()
+numComments=5

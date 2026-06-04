@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=PracQ1
+comment0.text=\r\nA\ company\ manufactures\ packing\ carton\ in\ four\ sizes\:\ 6\ boxes,\ 12\ boxes,\ 24\ boxes,\ and\ 48\ boxes.\r\nDesign\ a\ program\ to\ accept\ the\ number\ of\ boxes\ to\ be\ packed\ (N)\ by\ the\ user\ maximum\ upto\ 1000\ boxes\ and\ display\ the\ break-up\ of\ the\ cartons\ used\ in\ descending\ order\ of\ capacity.\r\npreference\ should\ be\ given\ to\ the\ highest\ capacity\ available\ and\ if\ boxes\ left\ are\ less\ than\ 6,\ an\ extra\ carton\ of\ capacity\ 6\ should\ be\ used.\r\n
+comment1.params=
+comment1.target=PracQ1()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=c
+comment3.target=void\ loop(int)
+comment4.params=c\ i
+comment4.target=void\ recloop(int,\ int)
+comment5.params=c
+comment5.target=void\ display(int)
+numComments=6

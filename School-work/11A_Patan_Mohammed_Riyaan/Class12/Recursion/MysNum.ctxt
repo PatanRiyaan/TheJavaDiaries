@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=MysNum
+comment0.text=\r\n[Mystery\ Number\ -\ if\ the\ number\ can\ be\ expressed\ by\ the\ sum\ of\ two\ numbers.\ Note\ thhat\ these\ two\ numbers\ must\ be\ reverse\ of\ eachother.]\r\nIt\ lies\ from\ 22\ to\ 198\ \=>\ (22\ <\=\ N\ <\=\ 198)\ It\ is\ called\ mytery\ numbers\ because\ these\ are\ the\ multiples\ of\ 11,\ and\ the\ sm\ of\ place\ values\ of\ unit\ (1)\ and\ tens\ (10)\ place\ in\ decimal\ numeration.\r\nExample\ 01\:\ INPUT\:\ 132\r\nworking\:\ 132/11\ \=\ 12\ which\ is\ obtained\ by\ adding\ 9\ +\ 3\ and\ 93+39\ \=\ 132\r\nOUTPUT\:\ 132\ is\ a\ mystery\ number\r\nExample\ 02\:\ INPUT\:\ 154\r\nworking\:\ 154/11\ \=\ 14\ which\ is\ obtained\ by\ adding\ 6\ +\ 8\ and\ 68+86\ \=\ 154\r\nOUTPUT\:\ 154\ is\ a\ mystery\ number\r\n176\r\n
+comment1.params=
+comment1.target=MysNum()
+comment2.params=num
+comment2.target=int\ revNum(int)
+comment3.params=ad1\ ad2
+comment3.target=int\ checkMys(int,\ int)
+comment4.params=
+comment4.target=void\ input()
+numComments=5

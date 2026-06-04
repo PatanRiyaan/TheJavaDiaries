@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=BouncyNumber
+comment0.text=\r\n\ 3.\ Bouncy\ Number\:\r\n\ if\ the\ digits\ of\ the\ numbers\ are\ unsorted,\ e.g.,\ 22344\ (not\ a\ bouncy\ number,\ ascending),\ \r\n\ 7410\ (not\ a\ bouncy\ number,\ descendiing)\r\n\ Note\:\ number\ should\ be\ greater\ than\ hundred\r\n\ Write\ a\ program\ to\ accept\ a\ number\ to\ check\ whether\ it\ is\ bouncy\ number\ or\ not\ and\ display\r\n\ default\ constructor,\ void\ accept,\ void\ calcualte,\ and\ void\ display();\r\n\ 12435\r\n\ 1441\r\n\ 1231\r\n\ 5431\r\n\ 538\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=BouncyNumber()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=
+comment3.target=void\ calculate()
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

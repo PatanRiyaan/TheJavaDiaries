@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=tic_tac_toe
+comment0.text=\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (08.07.24)\r\n
+comment1.params=d
+comment1.target=void\ print(char[][])
+comment2.params=d
+comment2.target=boolean\ isDiagonal(char[][])
+comment3.params=d
+comment3.target=boolean\ isStraight(char[][])
+comment4.params=
+comment4.target=void\ example()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=BinHarshad
+comment0.text=\r\nA\ Harshard\ Binary\ Number\ is\ binary\ numberwith\ atleast\ three\ digits\r\nwhose\ decimal\ equivalent\ is\ divisibile\ by\ the\ nuber\ of\ 1's\ in\ it.\r\ne.g.,\ 1100\ \=\ 12\ 12/2\ \=\ 6\ ->\ HBN\r\n10101\ \=\ 21,\ Number\ of\ 1s\ \=\ 3,\ 21/3\ \=\ 7\ ->\ HBN\r\n
+comment1.params=
+comment1.target=BinHarshad()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=k
+comment3.target=int\ countOnes(long)
+comment4.params=k\ base
+comment4.target=long\ toDecimal(long,\ int)
+comment5.params=
+comment5.target=void\ check()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

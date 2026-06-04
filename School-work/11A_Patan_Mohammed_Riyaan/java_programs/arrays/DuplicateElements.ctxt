@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=DuplicateElements
+comment0.text=\r\n\ To\ remove\ the\ duplicate\ elements\ in\ an\ array\ and\ sort\ the\ array;\r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (20.08.24)\r\n\ \ 1\ 2\ 3\ 4\ 5\ 7\ 6\ 3\ 9\ 10\ 2\r\n
+comment1.params=n
+comment1.target=void\ checkDup(int[])
+comment2.params=n\ len
+comment2.target=void\ print(int[],\ int)
+comment3.params=
+comment3.target=void\ main()
+numComments=4

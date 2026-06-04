@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Admission
+comment0.text=\r\n\ [ISC-2015]\r\nA\ class\ Admission\ contains\ admission\ numbers\ of\ 100\ students\ that\ re\ already\ arranged\ in\ ascending\ order.\r\nSome\ of\ the\ data\ members\ and\ memeber\ functions\ of\ the\ class\ are\ given\ below\:\r\nClass\ Name\:\ Admission\r\nData\ Members/Instance\ Variables\:\r\nAdno[]\ \:\ integer\ array\ to\ store\ admission\ numbers.\r\nMemeber\ functions/methods\:\r\nAdmission(int\ nn)\:\ constructor\ to\ initialise\ the\ array\ elements.\r\nvoid\ fillArray()\:\ to\ accept\ te\ elements/admission\ numbers\ into\ the\ array\ in\ ascending\ order.\r\nint\ binSearch(int\ l,\ int\ u,\ int\ v)\ \:\ to\ search\ a\ particular\ admission\ number\ (v)\ using\ binar\ search\ and\ recursion\ echnique\ and\ return\ \ if\ found\ else\ -1.\r\n\r\n
+comment1.params=nn
+comment1.target=Admission(int)
+comment2.params=
+comment2.target=void\ fillArray()
+comment3.params=l\ u\ v
+comment3.target=int\ binSearch(int,\ int,\ int)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

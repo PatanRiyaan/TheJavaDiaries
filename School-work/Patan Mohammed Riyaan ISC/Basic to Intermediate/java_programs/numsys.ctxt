@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=numsys
+comment0.text=\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=n
+comment1.target=int\ rev(int)
+comment2.params=s
+comment2.target=java.lang.String\ rev(java.lang.String)
+comment3.params=n
+comment3.target=int\ toBin(int)
+comment4.params=n
+comment4.target=int\ toOct(int)
+comment5.params=n
+comment5.target=java.lang.String\ toHexD(int)
+comment6.params=n
+comment6.target=void\ numberSystem(int)
+numComments=7

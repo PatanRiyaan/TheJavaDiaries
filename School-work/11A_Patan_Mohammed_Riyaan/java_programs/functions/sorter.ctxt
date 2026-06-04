@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=sorter
+comment0.text=\r\n\ QUESTION\ 21\r\nClass\ sorter\ contains\ an\ array\ of\ 100\ integers.\ Some\ of\ the\ member\ functions/methods\ of\ sorter\ are\ given\ below\:\r\n\r\nClass\ Name\:\ sorter\r\nData\ Memebrs/instance\ variables\:\r\nar[]\:\ integer\ array\ of\ maximum\ size\ 100.\r\nMember\ functions/methods\:\r\nsorter()\:\ constructor.\r\nvoid\ readlist()\:\ to\ input\ 100\ integers\ in\ the\ array.\r\nvoid\ displaylist()\:\ to\ display\ the\ list\ of\ sorted\ integers.\r\nint\ indexofmin(int\ startindex)\:\ returns\ the\ index\ /\ subscript\ of\ the\ smallest\ integer\ between\ the\r\nstartindex\ and\ the\ last\ index\ in\ the\ array.\r\nvoid\ selectionsort()\:\ sorts\ the\ array\ in\ ascending\ order\ using\ the\ selection\ sort\ algorithm\r\nby\ invoking\ function\ int\ indexofmin(int).\r\n\r\nSpecify\ the\ class\ sorter\ giving\ the\ details\ of\ the\ constructor\ and\ the\ functions\ void\ readlist(\ ),\ void\ displaylist(\ ),\ int\r\nindexofmin(int\ startindex)\ and\ void\ selectionsort(\ ).\ Define\ a\ main(\ )\ to\ create\ an\ object\ and\ call\ the\ methods\ to\ print\ the\ array\ in\ ascending\ order.\r\n\r\n[ISC\ 2002]\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=sorter()
+comment2.params=
+comment2.target=void\ readlist()
+comment3.params=
+comment3.target=void\ displaylist()
+comment4.params=
+comment4.target=void\ selectionsort()
+comment5.params=startindex
+comment5.target=int\ indexofmin(int)
+comment6.params=
+comment6.target=void\ main()
+numComments=7

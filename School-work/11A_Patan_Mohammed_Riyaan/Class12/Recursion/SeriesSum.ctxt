@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=SeriesSum
+comment1.params=
+comment1.target=SeriesSum()
+comment2.params=xx\ yy
+comment2.target=SeriesSum(int,\ int)
+comment3.params=m
+comment3.target=double\ FindFact(int)
+comment4.params=x\ y
+comment4.target=double\ FindPower(int,\ int)
+comment5.params=
+comment5.target=void\ calculate()
+comment6.params=
+comment6.target=void\ display()
+comment7.params=
+comment7.target=void\ main()
+numComments=8

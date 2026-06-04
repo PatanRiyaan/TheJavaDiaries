@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Sorter
+comment1.params=
+comment1.target=Sorter()
+comment2.params=
+comment2.target=void\ readlist()
+comment3.params=startindex
+comment3.target=int\ indexofmin(int)
+comment4.params=
+comment4.target=void\ selectionsort()
+comment5.params=
+comment5.target=void\ displaylist()
+numComments=6

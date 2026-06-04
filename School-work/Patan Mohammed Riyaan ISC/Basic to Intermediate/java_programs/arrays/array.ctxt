@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=array
+comment0.text=\r\n\ Magic\ square\:\ use\ right\ diagonal\ such\ that\ if\ it\ exceed\ then\ place\ th\ enext\ number\ in\ the\ above\ region,\ in\ the\ same\ column\r\n\ \ r\ \=\ n\ -\ 1;\ c\ \=\ n/2\ place\ 1\ in\ that\ index\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (22.08.24)\r\n
+comment1.params=
+comment1.target=void\ main()
+numComments=2

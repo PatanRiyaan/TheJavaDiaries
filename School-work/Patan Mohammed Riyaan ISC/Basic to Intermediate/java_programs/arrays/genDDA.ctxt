@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=genDDA
+comment0.text=\r\n\ Accept\ the\ order\ where\ N.\ order\:\ N\ *\ N\ Autofill\ elemetns.\r\n\ \r\n\ Generate\ matrix\ of\ order\ N\ where\ N\ is\ odd,\ this\ generated\ dda\ where\ where\ sum\ of\ principal,\ secondary,\ each\ row\ and\ each\ column\ \r\n\ are\ all\ same\ is\ called\ a\ magic\ square\ -\ No\ repetation\ of\ digits\ 1\ <\ x\ <\ N\ square\ where\ x\ is\ the\ limit\r\n\ below,\ r1\ \=\ 15,\ r2\ \=\ 15,\ r3\ \=\ 15,\ c1\ \=\ 15,\ c2\ \=\ 15,\ \ c3\ \=\ 15,\ pd\ \=\ 15,\ sd\ \=\ 15;\r\n\ Print\ the\ matrix\ in\ spiral\ order\r\n\ 492761835\r\n\ \ \ 4\ 9\ 2\r\n\ \ \ ->->->|\r\n\ \ \ 3\ 5\ 7\ |\r\n\ \ ->->\ \ \ |\ \ \r\n\ \ |8\ 1\ 6\ |\r\n\ \ <-<-<-\r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (20.8.24)\r\n
+comment1.params=N
+comment1.target=void\ gen(int)
+comment2.params=dda\ N
+comment2.target=void\ spiral(int[][],\ int)
+comment3.params=N
+comment3.target=void\ magicsq(int)
+numComments=4

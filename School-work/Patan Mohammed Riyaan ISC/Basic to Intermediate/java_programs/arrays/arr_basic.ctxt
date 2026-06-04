@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=arr_basic
+comment0.text=\r\n\ Number\ of\ passes\ in\ Selectin\ sort\ and\ Binary\ Sort,\ Number\ of\ comparisons,\ Convert\ a\ string\ to\ characer\ arry\ and\r\n\ Give\ the\ Maximum\ and\ Minimum\ character\r\n\ \r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (06.08.24)\r\n
+comment1.params=N
+comment1.target=int[]\ bubblesort(int[])
+comment2.params=N
+comment2.target=int[]\ selctionsort(int[])
+comment3.params=
+comment3.target=void\ StringMaxMin()
+comment4.params=
+comment4.target=void\ main()
+numComments=5

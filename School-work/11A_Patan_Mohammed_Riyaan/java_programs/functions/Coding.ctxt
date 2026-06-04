@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Coding
+comment0.text=\r\n\ Define\ \ a\ class\ Coding\ to\ perform\ string\ related\ operations\ on\ a\ word\ containing\ \r\n\ alphabets\ only.\r\n\ Example\:\ "Java"\r\n\ Output\:\ Original\ word\:\ Java\r\n\ J\ \=\ 74\r\n\ a\ \=\ 97\r\n\ v\ \=\ 118\r\n\ a\ \=\ 97\r\n\ Lowest\ ASCII\ code\:\ 74\r\n\ Highest\ ASCII\ code\:\ 118\r\n\ Class\ name\ \ \ \ \ \ \ Coding\r\n\ Data\ Memmebrs\:\ \r\n\ wrd\:\ stores\ the\ word\r\n\ len\:\ stores\ the\ length\ of\ the\ word\r\n\ \r\n\ Method/Member\ functions\:\r\n\ Coding()\:\ Default\ constructor\ to\ initialise\ the\ data\ members\ with\ legal\ initial\ values\r\n\ void\ accept()\:\ to\ accept\ a\ word\r\n\ void\ find()\:\ to\ display\ all\ te\ characters\ of\ 'wrd'\ along\ with\ their\ ASCII\ values.\r\n\ Also\ displays\ the\ lowest\ ACCI\ code\ and\ the\ highest\ ACII\ code\ in\ 'wrd'\r\n\ void\ show()\:\ to\ display\ the\ original\ word\ and\ all\ the\ characters\ of\ 'wrd'\ along\ with\ their\ ASCII\ code\r\n\ Also\ displays\ the\ lowest\ ACCI\ code\ and\ the\ highest\ ACII\ code\ in\ 'wrd'\ by\ invoking\ the\ function\ find()\r\n\ \r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Coding()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=
+comment3.target=void\ find()
+comment4.params=
+comment4.target=void\ show()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

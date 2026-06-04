@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=DDA_Two
+comment0.text=\r\n\ Write\ a\ program\ to\ accept\ 20\ e\=employee\ names\ in\ an\ array\ in\ ascending\ order\ and\ print\ the\ array;\r\n\ accept\ the\ name\ to\ be\ searched\ from\ the\ user\ and\ search\ the\ name\ using\ binary\ search.\r\n\ If\ found\ display\ the\ position\ of\ the\ element,\ else\ print\ the\ apt\ message\!\r\n\ \r\n\ Complexity\:\ O(n/2)\r\n\ \r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (12.08.24)\r\n
+comment1.params=
+comment1.target=void\ main()
+numComments=2

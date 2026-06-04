@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=program
+comment0.text=\r\n\ Diplay\ Fibnocci\ Series,\ 0\ 1\ 1\ 2,\ 3\ \=\ 2\ +\ 1,\ 5\ \=\ 2\ +\ 3,\ \r\n\ Prime\ palindrome.\r\n\ Accept\ a\ number,\ then\ n\ \=\ 15,\ Consecutive\ number,\ n\ \=\ 15,\ 4+5+6;\ 7+8;\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (11.07.24)\r\n
+comment1.params=n
+comment1.target=boolean\ isPalindrome(int)
+comment2.params=n
+comment2.target=boolean\ isPrime(int)
+comment3.params=n
+comment3.target=int\ primepal(int)
+comment4.params=n
+comment4.target=java.lang.String\ fibo(int)
+comment5.params=n
+comment5.target=void\ consec(int)
+comment6.params=n
+comment6.target=void\ findConsecutive(int)
+numComments=7

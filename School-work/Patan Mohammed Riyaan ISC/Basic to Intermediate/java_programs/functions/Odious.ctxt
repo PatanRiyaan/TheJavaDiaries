@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Odious
+comment0.text=\r\n\ In\ b/w\ space\r\n\ An\ odious\ is\ a\ whole\ number\:\ not\ a\ binary\:\ which\ has\ odd\ number\ of\ 1's\ in\ it's\ binary\ equivalent\r\n\ So\ u\ must\ have\ a\ n-1\ index\ of\ whole\ numbers,\ which\ must\ be\ converted\ to\ binary\ and\ check\ if\ odd\ number\ of\ ones.\r\n\ \r\n\ classname\:\ Odious\r\n\ data-members\:\ \r\n\ int\ num[]\:\ to\ store\ elements\ of\ maximum\ size\ 150\r\n\ int\ n\:\ is\ the\ actual\ size\ of\ the\ array.\r\n\ \r\n\ member-functions\:\r\n\ Odious()\:\ Default\ construction\ to\ store\ '0'\ in\ each\ array\ location\r\n\ Odious(int\ nx)\:\ Parameterised\ constructor\ to\ assign\ the\ argument\ nx\ to\ n\ as\ the\ size\ of\ the\ array\r\n\ void\ inputArray()\:\ to\ Enter\ n\ elements\ in\ to\ the\ array\ num.\r\n\ void\ printOdious()\:\ to\ read\ the\ numbers\ one\ by\ one\ from\ the\ array\ and\ print\ only\ the\ Odious\ numbers\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Odious()
+comment2.params=n
+comment2.target=java.lang.String\ rev(int)
+comment3.params=nx
+comment3.target=Odious(int)
+comment4.params=
+comment4.target=void\ inputArray()
+comment5.params=
+comment5.target=void\ printOdious()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

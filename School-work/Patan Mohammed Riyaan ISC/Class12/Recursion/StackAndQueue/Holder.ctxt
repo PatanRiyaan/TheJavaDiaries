@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Holder
+comment0.text=\r\nHolder\ is\ a\ kind\ of\ data\ structure\ which\ can\ store\ \r\nDatA\ STRUCTURE\ IS\ A\ LOGICAL\ ARRANGEMENRT\ OF\ DATA\ IN\ THE\ COMPUTER'S\ MAIN\ MEMORY\r\nCLASSIFIED\ INTO\ LINEAR\ AND\ NON-LINEAR\r\nLINEAR\ -\ STACK,\ QUEUE,\ ARRAYS,\ LINKEDLISTS\r\nSTACK\ -\ DS\ THAT\ RETREIVES\ AND\ STORES\ IN\ LAST\ IN\ FIRST\ OUT\ FASHION,\ or\ FIRST\ IN\ LAST\ OUT\ FASHION\r\n\r\nTHE\ PROCESS\ OF\ INSERTING\ EEMENT\ INTO\ A\ STACK\ IS\ CALLED\ AS\ PUSH\r\nAND\ THE\ PROCESS\ OF\ RETREIVING\ ELEMENT\ FROM\ STACK\ IS\ CALLED\ POP\r\nBOTH\ THESE\ OPERATIONS\ ARE\ DONE\ AT\ THE\ SAME\ INDEX\ CALLED\ AS\ TOP\r\nTOP\ AKA\ STACK\ POINTER\ POINTS\ TO\ THE\ TOP\ MOST\ ELEMENT\ OF\ THE\ STACK\ AT\ ANY\ POINT\ OF\ TIME,\ I.E.,\ RECENTLY\ INSERTED\ ELEMENT\ INTO\ THE\ STACK\r\n\r\nARRAY\ LIMITATION\ \:\ THE\ SIZE\ OF\ THE\ ARRAY\ IS\ STATIC\ OR\ FIXED\r\nPEEK\ -\ THE\ FUNCTION\ TO\ CHECK\ THE\ ELEMTN\ AT\ THE\ TOP\ INDEX\ BUT\ DOES\ NOT\ DELETE\ THE\ ELEMENT\ AND\ HENCE\ NO\ CHANGE\ IN\ THE\ STACK\ POINTER.\r\nOVERFLOW\ IS\ A\ SITUATION\ WHEN\ THE\ USER\ INERTS\ AN\ ELEMNT\ WHEN\ THE\ STACK\ SIZE\ IS\ FULL.\r\nUNDERFLOW\ OCCURS\ WHEN\ THE\ USER\ TRIES\ TO\ RETREIVES\ THE\ ELEMNT\ WHEN\ THE\ STACK\ IS\ EMPTY.\r\nfIRST\ CHECK\ FOR\ OVERFLOW,\ ONLY\ THEN\ INSERT;\ AND\ \r\n\r\nAPPLICATION\ OFSTACK\:\r\n1.\ BACKTRACKING\r\n2.\ EXECUTION\ OF\ FUNCTION\ CALLS\ AND\ RECURSIVE\ FUNCTIONS\r\n3.\ TO\ STORE\ THE\ DATA\ IN\ LIFO,\ E.G.,\ BROWSER\ HISTORY,\ CALL\ LOGS\r\n\r\nNON-LINEAR\ -\ GRAPHS\ AND\ TRESS\r\n\r\n---------\r\nQUEUE\ IS\ A\ LINEAR\ DATA\ STRCTURE\ THAT\ FOLLOWS\ FIRST\ IN\ FIRST\ OUT\ DATA\ ACCESS\ MECHANISM;\r\n
+comment1.params=
+comment1.target=Holder()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Holder\r\n
+comment2.params=y
+comment2.target=int\ sampleMethod(int)
+comment2.text=\r\n\ An\ example\ of\ a\ method\ -\ replace\ this\ comment\ with\ your\ own\r\n\r\n\ @param\ \ y\ \ a\ sample\ parameter\ for\ a\ method\r\n\ @return\ \ \ \ the\ sum\ of\ x\ and\ y\r\n
+numComments=3

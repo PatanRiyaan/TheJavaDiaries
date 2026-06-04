@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=InsSort
+comment0.text=\r\nInsertion\ Sort\ Mechanism\ \r\nComplexity\ of\ the\ algorithm\:\ n\ \=\ number\ of\ iterations\ of\ i-loop\r\nInference\ \:\ In\ one\ pass\ the\ whole\ array\ is\ sorted,\ Number\ of\ swaps\ is\ reduced\ and\ the\ comaprison\ is\ also\ reduced.\r\nCan\ come\ as\ a\ FITB\ question\r\n
+comment1.params=
+comment1.target=void\ accept()
+comment2.params=i
+comment2.target=void\ selecsort(int)
+comment3.params=
+comment3.target=void\ sot()
+comment4.params=ar
+comment4.target=void\ print(int[])
+numComments=5

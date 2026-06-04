@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=BinarySearch
+comment0.text=\r\n\ Use\ Binary\ Search\ on\ a\ sorted\ array\ of\ characters\ coming\ from\ an\ input\ word.\r\n\ e.g\:\ Today\ is\ a\ beautiful\ day\r\n\ O/P\:\ a\ beautiful\ day\ is\ Today\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (08.08.24)\r\n
+comment1.params=
+comment1.target=void\ main()
+numComments=2

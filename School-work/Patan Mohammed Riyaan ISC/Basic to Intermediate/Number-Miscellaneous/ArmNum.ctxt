@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=ArmNum
+comment0.text=\r\n\ Design\ a\ class\ ArmNum\ to\ check\ if\ a\ given\ is\ an\ armstrong\ number\ or\ not.\r\n\ A\ number\ is\ said\ to\ be\ Armstrong\ if\ sum\ of\ it\ digits\ rasied\ to\ the\ power\ of\ the\ lenght\ of\ the\ number\ is\ equal\ to\ the\ number\ itself\r\n\ 371,\ 1634,54748\r\n\ Class\ Nmae\:\ ArmNum\r\n\ Data\ memerbs\r\n\ n\ \:\ to\ stroe\ the\ number\r\n\ l\ \=\ to\ stroe\ the\ length\ of\ the\ number\r\n\ Methods\:\ \r\n\ ArmNum(int\ nm)\:\ parameterised\ contructor\ to\ initalise\ the\ data\ memebr\ n\ \=\ nm;\r\n\ int\ sum_pow(int\ i)\ \:\ returns\ the\ sum\ of\ each\ digit\ raidsed\ to\ the\ power\ of\ the\ length\ of\ the\ number\ using\ reursive\ method\r\n\ void\ isArmstrong()\:\ checks\ whether\ the\ given\ number\ is\ armstrong\ or\ not\ by\ invoking\ sum_pow\ and\ displays\ the\ result\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=nm
+comment1.target=ArmNum(int)
+comment2.params=i
+comment2.target=int\ sum_pow(int)
+comment3.params=
+comment3.target=void\ isArmstrong()
+numComments=4

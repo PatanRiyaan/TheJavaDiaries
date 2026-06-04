@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=series
+comment0.text=\r\n\ Q\:\ 1.\ 0,7,26,63...n\r\n\ 2.\ 12,\ 123,\ 1234\ ...n\r\n\ 3.\ 1\ +\ 9\ +\ 28\ ...\ n\r\n\ 4.\ 0.3\ \=\ 3/10\ 0.33\ 33/100\r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (5.07.24)\r\n
+comment1.params=n
+comment1.target=int\ one(int)
+comment2.params=n
+comment2.target=int\ two(int)
+comment3.params=n
+comment3.target=int\ three(int)
+comment4.params=n
+comment4.target=int\ four(int)
+comment5.params=n
+comment5.target=boolean\ isPrime(int)
+comment6.params=n\ m
+comment6.target=void\ twp(int,\ int)
+comment7.params=
+comment7.target=void\ main()
+numComments=8

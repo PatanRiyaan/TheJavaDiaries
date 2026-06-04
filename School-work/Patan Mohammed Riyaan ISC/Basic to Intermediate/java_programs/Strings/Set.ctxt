@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=Set
+comment0.text=\r\nA\ set\ is\ a\ collection\ in\ which\ there\ is\ no\ duplication\ of\ elements.\ S\ \=\ {1,\ 6,\ 9,\ 24}\ is\ a\ set\ of\ 4\ distinct\ integer\ elements.\r\nAn\ array\ of\ integers\ may\ be\ used\ to\ represent\ a\ set.\ Assume\ that\ the\ set\ contains\ maximum\ of\ 50\ elements.\r\nDesign\ a\ class\ Set\ with\ the\ following\ details\:\r\nClass\ Name\:\ St\r\nData\ Members/Instance\ variables\:\r\narr[]\ \:\ an\ array\ of\ integers\ to\ store\ the\ elements\ of\ the\ set.\r\nn\ \:\ an\ integer\ to\ store\ the\ total\ number\ of\ elements\ in\ the\ set.'\r\nMemeber\ Functions/methods\:\r\nSet(int\ nm)\ \:\ Constructor\ to\ initialise\ n\ \=\ nm\ and\ the\ array\ arr[]\r\nvoid\ readelements()\ \:\ reads\ the\ elements\ of\ the\ sets.\r\nvoid\ displayelements()\ \:\ displays\ the\ elements\ of\ the\ sets.\ \ \r\nint\ getsize()\ \:\ returns\ n,\ the\ number\ of\ elements\ of\ the\ set.\r\nint\ has(int\ ele)\ \:\ returns\ 1\ if\ ele\ belongs\ to\ the\ current\ set\ object\ otherwise\ 0.\r\nSet\ intersection(Set\ d)\ \:\ intersection\ of\ set\ object\ d\ and\ the\ current\ set\ object,\ i.e,\ the\ set\ containing\ the\ elements\ that\ are\ common\ to\ both\ sets\r\nSet\ union(Set\ d)\ \:\ returns\ the\ union\ of\ set\ object\ d\ and\ the\ correct\ set\ object,\ i.e.,\ the\ object\ continaing\ the\ elements\ that\ are\ present\ in\ both\ the\ sets.\r\nSpecify\ the\ class\ Set\ giving\ detials\ of\ the\ constructor\ and\ functions\ void\ readelements(),\ void\ displayelements()\ int\ getsize(),\ int\ has(int\ ele),\ Set\ intersection(Set\ d),\ and\ Set\ union(Set\ d).\r\nDefine\ a\ main()\ function\ to\ create\ set\ objects\ and\ call\ the\ fnctions\ accordingly\ to\ enable\ the\ task.\ \r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Set()
+comment2.params=nm
+comment2.target=Set(int)
+comment3.params=
+comment3.target=void\ readelements()
+comment4.params=
+comment4.target=void\ displayelements()
+comment5.params=
+comment5.target=int\ getsize()
+comment6.params=ele
+comment6.target=int\ has(int)
+comment7.params=d
+comment7.target=Strings.Set\ intersection(Strings.Set)
+numComments=8

@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=awesomeProgram
+comment0.text=\r\n\ 1'st\ find\ maximum\ consecutive\ 1's\ \r\n\ and\ replace\ zeroes\ before\ and\ after\ the\ set\ of\ consecutive\ one's\r\n\ one\ before\ one\ after\ and\ continue;\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=awesomeProgram()
+comment2.params=n\ len
+comment2.target=void\ prlong(long[],\ long)
+comment3.params=
+comment3.target=void\ accept()
+comment4.params=n\ len
+comment4.target=void\ calculate(long[],\ long)
+comment5.params=
+comment5.target=void\ main()
+numComments=6

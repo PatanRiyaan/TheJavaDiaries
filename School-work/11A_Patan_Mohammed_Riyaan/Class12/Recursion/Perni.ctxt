@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Perni
+comment0.text=\r\n\ Since\ it\ is\ already\ a\ binary\ number\ so\ sum\ of\ digits\ gives\ the\ numbers\ of\ ones.\r\n
+comment1.params=
+comment1.target=Perni()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=k
+comment3.target=int\ cOne(int)
+comment4.params=k
+comment4.target=int\ countOne(int)
+comment5.params=
+comment5.target=void\ check()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

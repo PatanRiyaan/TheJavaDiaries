@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=DeciHex
+comment0.text=\ e.g\:\ i/p\ \=\ 25,\ o/p\ \=\ 19,\ i/p\ \=\ 28,\ o/p\ \=\ 1C\r\nClass\ Name\:\ DexiHex\r\nData\ Memebers\r\nint\ num\:\ stores\ the\ decimal\ num\r\nString\ hexa\:\ to\ store\ the\ hexa\ decimal\ equivalent\ \r\nMember\ methods\:\r\nDeciHex()\ \:\ \ default\ constructor\r\nvoid\ getNum()\ \:\ to\ accept\ the\ input\r\nvoid\ convert(int\ n)\ \:\ find\ the\ hexa\ decimal\ equivalent\ of\ the\ paramter\ n\ using\ recursion\r\nvoid\ display()\ \:\ dispays\ the\ input\ as\ well\ as\ the\ output\ by\ invoking\ the\ function\ \r\n
+comment1.params=
+comment1.target=DeciHex()
+comment2.params=
+comment2.target=void\ getNum()
+comment3.params=n
+comment3.target=void\ convert(int)
+comment4.params=n
+comment4.target=void\ convert2(int)
+comment5.params=
+comment5.target=void\ display()
+numComments=6

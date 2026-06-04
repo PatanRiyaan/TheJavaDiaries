@@ -1,0 +1,14 @@
+02.07.2025
+
+WordFreq
+
+Input: Is it raining? You may get wet if it is raining.
+
+Output: Is it raining
+	You may get wet if it is raining
+
+1. Accept a Paragraph.
+2. Check if it has ONLY 2 sentences (each sentence ends with
+	!  .  ? only).
+3. Check of the common words of the sentence and display
+	its frequency.

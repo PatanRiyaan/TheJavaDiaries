@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Palprime
+comment0.text=\r\nA\ class\ Palprime\ has\ been\ defined\ to\ display\ Palprime\ words\ from\ a\ sentence.\ \r\nPalprime\ is\ a\ palindrome\ word\ and\ its\ length\ is\ a\ prime\ number.\r\n\r\nExample\:\r\nInput\:\r\nMY\ MOM\ POSSESSES\ A\ GOOD\ LEVEL\ OF\ KNOWLEDGE\ IN\ MALAYALAM\r\n\r\nOutput\:\r\nMOM,\ LEVEL\r\n\r\nThe\ details\ of\ the\ members\ of\ the\ class\ are\ given\ below\:\r\n\r\nClass\ name\ \:\ Palprime\r\n\r\nData\ member/instance\ variable\:\r\nline\ \:\ to\ store\ a\ sentence\r\n\r\nMethods/Member\ functions\:\r\n\r\nPalprime()\ \:\r\nconstructor\ to\ initialise\ data\ member\r\n\r\nvoid\ input()\ \:\r\nto\ accept\ the\ sentence\ in\ UPPER\ CASE\r\n\r\nboolean\ isPalin(String\ n)\ \:\r\nto\ check\ whether\ the\ string\ n\ is\ a\ palindrome\ word\ and\ return\ true,\ \r\notherwise\ return\ false\r\n\r\nboolean\ primelen(String\ n)\ \:\r\nto\ find\ the\ length\ of\ the\ string\ and\ to\ check\ for\ prime\ and\ return\ true\ \r\nif\ the\ length\ is\ a\ prime\ number\ otherwise\ return\ false\r\n\r\nvoid\ display()\ \:\r\nto\ display\ the\ palprime\ word(s)\ from\ the\ sentence\ by\ invoking\ \r\nisPalin()\ and\ primelen()\r\n\r\nSpecify\ the\ class\ Palprime\ giving\ details\ of\ the\ constructor(),\ void\ input(),\ \r\nboolean\ isPalin(String),\ boolean\ primelen(String)\ and\ void\ display().\ \r\n\r\nDefine\ the\ main()\ function\ to\ create\ an\ object\ and\ call\ the\ member\ functions\ \r\naccordingly\ to\ enable\ the\ task.\r\n
+comment1.params=
+comment1.target=Palprime()
+comment2.params=
+comment2.target=void\ input()
+comment3.params=n
+comment3.target=boolean\ isPalin(java.lang.String)
+comment4.params=n
+comment4.target=boolean\ primelen(java.lang.String)
+comment5.params=
+comment5.target=void\ display()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

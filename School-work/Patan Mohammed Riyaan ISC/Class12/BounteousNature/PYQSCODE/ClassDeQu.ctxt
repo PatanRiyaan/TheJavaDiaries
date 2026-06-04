@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ClassDeQu
+comment1.params=element
+comment1.target=void\ push_front(int)
+comment2.params=element
+comment2.target=void\ push_back(int)
+comment3.params=
+comment3.target=void\ display()
+comment4.params=
+comment4.target=int\ pop_front()
+comment5.params=
+comment5.target=int\ pop_back()
+numComments=6

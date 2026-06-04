@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=check
+comment1.params=num\ x\ y
+comment1.target=int\ Mystery(int,\ int,\ int)
+comment2.params=x
+comment2.target=boolean\ num(int)
+comment3.params=x
+comment3.target=int\ num1(int)
+comment4.params=m
+comment4.target=int\ magicfun(int)
+comment5.params=m
+comment5.target=int\ magicfun2(int)
+comment6.params=nn
+comment6.target=check(int)
+comment7.params=i
+comment7.target=int\ sum_pow(int)
+comment8.params=
+comment8.target=void\ isArmstrong()
+comment9.params=args
+comment9.target=void\ main(java.lang.String[])
+numComments=10

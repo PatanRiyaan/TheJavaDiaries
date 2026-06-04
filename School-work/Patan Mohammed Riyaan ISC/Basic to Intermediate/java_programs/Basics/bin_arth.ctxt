@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=bin_arth
+comment0.text=\r\n\ Performs\ Binry\ Arith,ethics\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=m\ n
+comment1.target=int\ binadd(java.lang.String,\ java.lang.String)
+comment2.params=m\ n
+comment2.target=int\ binsub(java.lang.String,\ java.lang.String)
+comment3.params=m\ n
+comment3.target=int\ binmul(java.lang.String,\ java.lang.String)
+comment4.params=m\ n
+comment4.target=int\ bindiv(java.lang.String,\ java.lang.String)
+comment5.params=
+comment5.target=int\ math()
+numComments=6

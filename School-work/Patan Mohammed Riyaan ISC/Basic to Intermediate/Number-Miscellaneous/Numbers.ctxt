@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Numbers
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Numbers\ here.\r\n\ As\ per\ the\ number\ theory\ there\ are\ many\ types\ of\ special\ numbers.\ Some\ of\ these\ special\ number\ types\ are\ given\ below\:\r\n\ Armstrong\ /\ narcisscit\ \ Number\:\ An\ armstrong\ number\ aka,\ -----\ number\ is\ the\ one,\ whose\ individual\ digits'\ cube\ sum\ is\ equal\ to\ the\ number\ itself.\r\n\ e.g.,\ 407\ is\ an\ armstrong\ number\ becasue\ 407\ \=\ 64\ +\ 0\ +\ 343\r\n\ Armstrong\ Like\ numbers\:\ An\ armstrong\ number\ is\ a\ 3\ digit\ number\ that\ is\ equal\ to\ the\ sum\ of\ the\ cubes\ of\ all\ its\ digits.\ \r\n\ There\ are\ numbers\ that\ are\ armstrong\ like\ e.g.,\ the\ numbers\ that\ are\ equla\ to\ the\ sums\ of\ cubes\ of\ its\ third\ part\r\n\ 165033\:\ 16*16*16\ +\ 50*50*50\ +\ 33*33*33\r\n\ Similarly\ a\ 9-digit\ number\ 166500333\:\ 166*166*166\ +\ 500*500*500\ +\ 333*333*333\r\n\ \r\n\ Write\ a\ class\ called\ Numbers\ with\ the\ following\ instructions\r\n\ Class\ Name\:\ Numbers\r\n\ Data\ Memebers\ /\ Instance\ Variables\:\ \r\n\ number\ \:\ long\ type\r\n\ \r\n\ Memeber\ Methods\ /\ Functions\:\r\n\ boolean\ isArmstrong()\:\ checks\ for\ the\ armstrong\ number\r\n\ boolean\ isArmstrongLike()\:\ checks\ for\ armstrong\ like\ numbers\r\n\ void\ genArmstrongNos()\ \:\ Generates\ armstrong\ numbers\r\n\ void\ genArmstrongLikeNos()\:\ Generates\ 6-digit\ armstrong\ number\r\n
+comment1.params=num
+comment1.target=boolean\ isArmstrong(long)
+comment2.params=num
+comment2.target=boolean\ isArmstrongLike(long)
+comment3.params=
+comment3.target=void\ genArmstrongNos()
+comment4.params=
+comment4.target=void\ genArmstrongLikeNos()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

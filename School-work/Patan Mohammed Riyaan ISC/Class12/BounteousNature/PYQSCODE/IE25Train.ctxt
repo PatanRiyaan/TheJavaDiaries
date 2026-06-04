@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=IE25Train
+comment1.params=trainName\ ticketPrice\ trainNumber
+comment1.target=Train(java.lang.String,\ double,\ long)
+comment2.params=
+comment2.target=void\ displayDetails()
+comment3.params=
+comment3.target=void\ main()
+numComments=4

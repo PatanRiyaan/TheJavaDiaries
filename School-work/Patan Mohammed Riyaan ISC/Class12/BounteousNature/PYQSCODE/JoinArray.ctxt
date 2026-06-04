@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=JoinArray
+comment0.text=\r\nA\ class\ JoinArray\ contains\ an\ array\ of\ integer\ elements.\ Form\ a\ new\ array\ which\ will\ contain\ \r\nelements\ of\ the\ second\ array\ from\ last\ index\ to\ first\ index\ followed\ by\ elements\ of\ the\ first\ \r\narray\ from\ last\ index\ to\ first\ index.\r\n\r\nExample\:\r\nArray1\:\ 9\ \ 7\ \ 6\ \ 4\r\nArray2\:\ 8\ \ 3\ \ 2\ \ 1\r\n\r\nResultant\ Array\:\r\n1\ \ 2\ \ 3\ \ 8\ \ 4\ \ 6\ \ 7\ \ 9\r\n\r\nThe\ details\ of\ the\ members\ of\ the\ class\ are\ given\ below\:\r\n\r\nClass\ name\ \:\ JoinArray\r\n\r\nData\ members/instance\ variables\:\r\narr[]\ \:\ integer\ array\r\nsize\ \ \:\ integer\ to\ store\ the\ size\ of\ the\ array\r\n\r\nMember\ functions/methods\:\r\n\r\nJoinArray(int\ s)\ \:\r\nparameterised\ constructor\ to\ initialise\ size\ \=\ s\r\n\r\nvoid\ accept()\ \:\r\nto\ input\ the\ elements\ of\ the\ array\r\n\r\nJoinArray\ attach(JoinArray\ P,\ JoinArray\ Q)\ \:\r\nto\ return\ the\ resultant\ array\ after\ combining\ arrays\ of\ objects\ P\ and\ Q\ \r\nas\ per\ the\ description\ given\ above\r\n\r\nvoid\ display()\ \:\r\nto\ display\ the\ array\ elements\r\n\r\nSpecify\ the\ class\ JoinArray\ giving\ details\ of\ the\ constructor(int),\ void\ accept(),\ \r\nJoinArray\ attach(JoinArray,\ JoinArray)\ and\ void\ display().\ \r\n\r\nDefine\ the\ main()\ function\ to\ create\ objects\ and\ call\ the\ functions\ accordingly\ \r\nto\ enable\ the\ task.\r\n
+comment1.params=s
+comment1.target=JoinArray(int)
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=P\ Q
+comment3.target=JoinArray\ attach(JoinArray,\ JoinArray)
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Sorting
+comment0.text=\r\n\r\n
+comment1.params=
+comment1.target=Sorting()
+comment2.params=
+comment2.target=void\ readtxt()
+comment3.params=
+comment3.target=void\ sorttxt()
+comment4.params=
+comment4.target=void\ changedtxt()
+comment5.params=
+comment5.target=void\ out()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

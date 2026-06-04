@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Slope
+comment0.text=\r\n\ '.'\ is\ called\ the\ reference\ operator\ sc.nextInt\ \=>\ nxtInt\ is\ reference\ of\ scanner\ class\r\nM\ \=\ (y2\ -\ y1)/(x2\ -\ x1)\r\nClass\:\ Slope\r\nData\ Memebers\:\r\ndouble\ x,\ y\:\ to\ store\ the\ coordinates\r\ndouble\ m\:\ to\ store\ the\ slope\r\nMmeber\ Methods\:\r\nSlope()\ \:\ default\ constructor\r\nAccept()\ \:\ to\ input\ the\ coordiantes\r\nvoid\ calculate(Slope\ A,\ Slope\ B)\:\ to\ calculate\ slope\r\ndisplay()\ \:\ To\ display\ the\ slope\r\n
+comment1.params=
+comment1.target=Slope()
+comment2.params=
+comment2.target=void\ Accept()
+comment3.params=A\ B
+comment3.target=void\ calculate(Slope,\ Slope)
+comment4.params=
+comment4.target=void\ display()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

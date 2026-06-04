@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=FibonnaciString
+comment0.text=\r\n\ i)\ WAP\ to\ generate\ Fibonacci\ strings\:\ A,\ B,\ BA,\ BAB,\ BAB\ BA,\ BABBA\ +\ BAB,\ (BABBABAB\ +\ BAB)\ +\ BA,\ \ upto\ a\ limit.\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (05-11-24)\r\n\ static\:\ no\ need\ to\ call\ by\ object\ creation\r\n\ static\ variable\:\ \r\n\ why\ is\ main()\ fucntion\ always\ static\:\ By\ default\ it\ becomes\ "class\ variable"\ or\ "class\ function"\ and\ therefore\ and\ can\ ber\ accessed\ by\ all\ the\ methods\r\n\ the\ .this()\ function,\ final\:\ fixed\ constant\r\n\ therefore,\ there\ is\ also\ a\ final\ method;\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

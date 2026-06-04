@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Crazy
+comment0.text=\r\nQuestion\ 3\r\nWrite\ a\ program\ to\ accept\ a\ sentence\ which\ may\ be\ terminated\ by\ either\ \u2018.\u2019,\ \u2018?\u2019\ or\ \u2018\!\u2019\ only.\ The\ words\ are\ to\ be\ separated\ by\ a\ single\ blank\ space\ and\ are\ in\ uppercase.\r\n\r\nPerform\ the\ following\ tasks\:\r\n\r\n(a)\ Check\ for\ the\ validity\ of\ the\ accepted\ sentence.\r\n\r\n(b)\ Convert\ the\ non-palindrome\ words\ of\ the\ sentence\ into\ palindrome\ words\ by\ concatenating\ the\ word\ by\ its\ reverse\ (excluding\ the\ last\ character).\r\n\r\nExample\:\r\n\r\nThe\ reverse\ of\ the\ word\ HELP\ would\ be\ LEH\ (omitting\ the\ last\ alphabet)\ and\ by\ concatenating\ both,\ the\ new\ palindrome\ word\ is\ HELPLEH.\ Thus,\ the\ word\ HELP\ becomes\ HELPLEH.\r\n\r\nNote\:\ The\ words\ which\ end\ with\ repeated\ alphabets,\ for\ example\ ABB\ would\ become\ ABBA\ and\ not\ ABBBA\ and\ XAZZZ\ becomes\ XAZZZAX.\r\n\r\n[Palindrome\ word\:\ Spells\ same\ from\ either\ side.\ Example\:\ DAD,\ MADAM\ etc.]\r\n\r\n(c)\ Display\ the\ original\ sentence\ along\ with\ the\ converted\ sentence.\r\n\r\nTest\ your\ program\ for\ the\ following\ data\ and\ some\ random\ data\:\r\n\r\nExample\ 1\r\n\r\nINPUT\:\r\nTHE\ BIRD\ IS\ FLYING.\r\n\r\nOUTPUT\:\r\nTHE\ BIRD\ IS\ FLYING.\r\nTHEHT\ BIRDRIB\ ISI\ FLYINGNIYLF\r\n\r\nExample\ 2\r\n\r\nINPUT\:\r\nIS\ THE\ WATER\ LEVEL\ RISING?\r\n\r\nOUTPUT\:\r\nIS\ THE\ WATER\ LEVEL\ RISING?\r\nISI\ THEHT\ WATERETAW\ LEVEL\ RISINGNISIR\r\n\r\nExample\ 3\r\n\r\nINPUT\:\r\nTHIS\ MOBILE\ APP\ LOOKS\ FINE.\r\n\r\nOUTPUT\:\r\nTHIS\ MOBILE\ APP\ LOOKS\ FINE.\r\nTHISIHT\ MOBILELIBOM\ APPA\ LOOKSKOOL\ FINENIF\r\n\r\nExample\ 3\r\n\r\nINPUT\:\r\nYOU\ MUST\ BE\ CRAZY\#\r\n\r\nOUTPUT\:\r\nINVALID\ INPUT\r\n
+comment1.params=
+comment1.target=Crazy()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Crazy\r\n
+comment2.params=y
+comment2.target=int\ sampleMethod(int)
+comment2.text=\r\n\ An\ example\ of\ a\ method\ -\ replace\ this\ comment\ with\ your\ own\r\n\r\n\ @param\ \ y\ \ a\ sample\ parameter\ for\ a\ method\r\n\ @return\ \ \ \ the\ sum\ of\ x\ and\ y\r\n
+numComments=3

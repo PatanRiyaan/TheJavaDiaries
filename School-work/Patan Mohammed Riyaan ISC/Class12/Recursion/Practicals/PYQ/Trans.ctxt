@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Trans
+comment0.text=\r\nA\ class\ Trans\ is\ defined\ to\ find\ the\ transpose\ of\ a\ square\ matrix.\ \r\nA\ transpose\ of\ a\ matrix\ is\ obtained\ by\ interchanging\ the\ elements\ of\ the\ rows\ and\ columns.\r\nExample\:\ If\ size\ of\ the\ matrix\ \=\ 3,\ then\r\nORIGINAL\r\n11\t5\t7\r\n8\t13\t9\r\n1\t6\t20\r\nTRANSPOSE\r\n11\t8\t1\r\n5\t13\t6\r\n7\t9\t20\r\nSome\ of\ the\ members\ of\ the\ class\ are\ given\ below\:\r\nClass\ name\:\ Trans\r\nData\ members/instance\ variables\:\r\narr[][]\:\ to\ store\ integers\ in\ the\ matrix\r\nm\:\ integer\ to\ store\ the\ size\ of\ the\ matrix\r\nMethods/Member\ functions\:\r\nTrans(int\ mm)\:\ parameterized\ constructor\ to\ initialize\ the\ data\ member\ m\ \=\ mm\r\nvoid\ fillarray()\:\ to\ enter\ integer\ elements\ in\ the\ matrix\r\nvoid\ transpose()\:\ to\ create\ the\ transpose\ of\ the\ given\ matrix\r\nvoid\ display()\:\ displays\ the\ original\ matrix\ and\ the\ transposed\ matrix\ by\ invoking\ the\ method\ transpose()\r\nSpecify\ the\ class\ Trans\ giving\ details\ of\ the\ constructor(),\ void\ fillarray(),\ void\ transpose()\ and\ void\ display().\ \r\nDefine\ a\ main()\ function\ to\ create\ an\ object\ and\ call\ the\ functions\ accordingly\ to\ enable\ the\ task.\r\n
+comment1.params=mm
+comment1.target=Trans(int)
+comment2.params=
+comment2.target=void\ fillarray()
+comment3.params=
+comment3.target=void\ transpose()
+comment4.params=
+comment4.target=void\ display()
+comment5.params=
+comment5.target=void\ main()
+numComments=6

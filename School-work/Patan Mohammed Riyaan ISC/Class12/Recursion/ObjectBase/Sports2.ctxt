@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Sports2
+comment1.params=
+comment1.target=Sports2()
+comment2.params=n\ name
+comment2.target=Sports2(int,\ java.lang.String)
+comment3.params=
+comment3.target=void\ fillHeight()
+comment4.params=
+comment4.target=double\ averageHeight()
+comment5.params=s1\ s2
+comment5.target=java.lang.String\ comapre(Sports2,\ Sports2)
+comment6.params=msg
+comment6.target=void\ display(java.lang.String)
+comment7.params=args
+comment7.target=void\ main(java.lang.String[])
+numComments=8

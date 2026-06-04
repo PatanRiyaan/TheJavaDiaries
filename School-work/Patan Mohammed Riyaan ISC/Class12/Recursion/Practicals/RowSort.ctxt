@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=RowSort
+comment0.text=\r\nQuestion\ 2\r\nWrite\ a\ program\ to\ declare\ a\ matrix\ a[][]\ of\ order\ (m\ \u00D7\ n)\ where\ 'm'\ is\ the\ number\ of\ rows\ and\ 'n'\ is\ the\ number\ of\ columns\ such\ that\ the\ values\ of\ both\ 'm'\ and\ 'n'\ must\ be\ greater\ than\ 2\ and\ less\ than\ 10.\ Allow\ the\ user\ to\ input\ integers\ into\ this\ matrix.\ Perform\ the\ following\ tasks\ on\ the\ matrix\:\r\n\r\nDisplay\ the\ original\ matrix.\r\nSort\ each\ row\ of\ the\ matrix\ in\ ascending\ order\ using\ any\ standard\ sorting\ technique.\r\nDisplay\ the\ changed\ matrix\ after\ sorting\ each\ row.\r\nTest\ your\ program\ for\ the\ following\ data\ and\ some\ random\ data\:\r\n\r\nExample\ 1\r\n\r\nINPUT\:\r\nM\ \=\ 4\r\nN\ \=\ 3\r\n\r\nENTER\ ELEMENTS\ OF\ MATRIX\:\r\n\r\nOUTPUT\:\r\nORIGINAL\ MATRIX\r\n\r\n\r\nMATRIX\ AFTER\ SORTING\ ROWS\r\n\r\nExample\ 2\r\n\r\nINPUT\:\r\nM\ \=\ 3\r\nN\ \=\ 3\r\n\r\nENTER\ ELEMENTS\ OF\ MATRIX\r\n\r\nOUTPUT\:\r\nORIGINAL\ MATRIX\r\n\r\nMATRIX\ AFTER\ SORTING\ ROWS\r\n\r\n\r\nExample\ 3\r\n\r\nINPUT\:\r\nM\ \=\ 11\r\nN\ \=\ 5\r\n\r\nOUTPUT\:\r\nMATRIX\ SIZE\ OUT\ OF\ RANGE.\r\n
+comment1.params=
+comment1.target=RowSort()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ RowSort\r\n
+comment2.params=y
+comment2.target=int\ sampleMethod(int)
+comment2.text=\r\n\ An\ example\ of\ a\ method\ -\ replace\ this\ comment\ with\ your\ own\r\n\r\n\ @param\ \ y\ \ a\ sample\ parameter\ for\ a\ method\r\n\ @return\ \ \ \ the\ sum\ of\ x\ and\ y\r\n
+numComments=3

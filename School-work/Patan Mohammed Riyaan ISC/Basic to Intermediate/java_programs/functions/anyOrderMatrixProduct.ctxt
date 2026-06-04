@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=anyOrderMatrixProduct
+comment0.text=\r\n\r\n\ @author\ (Patan\ Mohammed\ Riyaan)\r\n\ @version\ (14-10-24)\r\n
+comment1.params=x\ y\ z\ a
+comment1.target=anyOrderMatrixProduct(int,\ int,\ int,\ int)
+comment2.params=r\ c
+comment2.target=int[][]\ accept(int,\ int)
+comment3.params=x\ r\ c
+comment3.target=void\ print(int[][],\ int,\ int)
+comment4.params=a\ b
+comment4.target=void\ product(int[][],\ int[][])
+comment5.params=
+comment5.target=void\ main()
+numComments=6

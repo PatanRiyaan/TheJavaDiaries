@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Combine
+comment0.text=\r\n\ \r\nA\ class\ Combine\ contains\ an\ array\ of\ integers\ which\ combines\ two\ arrays\ into\ a\ single\ array\ including\ hte\ duplicate\ elements\ if\ any\ and\ sorts\ the\ combined\ array\r\nData\ memebrs/Instance\ Variables\:\r\ncom[]\ \:\ integer\ array\r\nsize\ \:\ size\ of\ the\ array\r\nMember\ Functions\ /\ methods\:\r\nCombine(int\ num)\ parameterised\ constructor\ to\ assign\ the\ size\ \=\ num;\r\nvoid\ inputArray()\ \:\ to\ accept\ array\ elements\r\nvoid\ sort()\ \:\ sorts\ the\ elements\ of\ the\ combined\ array\ in\ ascending\ order\ using\ the\ selection\ technique;\r\nvoid\ mix(Combine\ a,\ Comibine\ b)\ \:\ combines\ the\ parameteried\ onject\ arrays\ and\ store\ the\ result\ in\ the\ current\ object's\ array\ along\ with\ duplicate\ elements\ if\ any\r\nvoid\ display()\ \:\ displays\ the\ array\ elements.\r\n\r\n
+comment1.params=num
+comment1.target=Combine(int)
+comment2.params=sc
+comment2.target=void\ inputArray(java.util.Scanner)
+comment3.params=
+comment3.target=void\ sort()
+comment4.params=a\ b
+comment4.target=void\ mix(Combine,\ Combine)
+comment5.params=
+comment5.target=void\ display()
+comment6.params=args
+comment6.target=void\ main(java.lang.String[])
+numComments=7

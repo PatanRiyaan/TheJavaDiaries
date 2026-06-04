@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=Sports
+comment0.text=\r\nA\ sports\ academy\ wants\ to\ conduct\ a\ freindly\ match\ between\ two\ teams\ with\ maximum\ fifteen\ players.\r\nA\ class\ Spots\ contains\ three\ data\ members,\ to\ store\ the\ name\ of\ the\ team\ with\ 'n'\ number\ of\ players\ and\ their\ height\ of\ each.\r\nDesign\ a\ class\ Sports\ to\ compare\ the\ average\ height\ of\ both\ the\ teams.\r\nClass\ Name\:\ Sports\r\nData\ Members/Instance\ Variables\r\nheight[]\ \:\ to\ store\ the\ height\ of\ each\ player.\r\nname\:\ to\ store\ the\ name\ of\ the\ team\r\nn\ \:\ to\ store\ the\ toatal\ number\ of\ players.\r\nMembers\ Methods\:\ \r\nSports()\:\ Default\ constructor\r\nSports(int\ n,\ String\ name)\:\ to\ \ initialize\ the\ number\ of\ players\ and\ name\ of\ the\ team\r\nvoid\ fillHeight()\:\ to\ enter\ the\ height\ of\ all\ the\ players\r\ndouble\ averageHeight()\ \:\ to\ calculate\ average\ height\ of\ the\ team.\r\nString\ compare(Sports\ s1,\ Sports\ s2)\ \:\ to\ compare\ average\ height\ of\ both\ the\ teams\ and\ return\ the\ name\ of\ players\r\n-Expected\ this\ year\ for\ application-\r\nUse\:\ Number\ of\ data\ memebers\ can\ be\ reduced\ such\ that\ we\ do\ not\ need\ the\ number\ of\ objects\ times\ the\ datamemebers\ for\ \r\nThe\ dot\ operator\ is\ used\ to\ access\ the\ referecnce\ of\ a\ object.\ Reuse\ the\ datamembers\ -\ polymorphism.\r\nvoid\ display(String\ msg)\:\ to\ display\ the\ name\ of\ the\ team\ with\ the\ higher\ average\ height\ stored\ in\ msg.\ If\ both\ the\ teams\ have\ the\ same\ average\ height\ then\ msg\ should\ be\ "Both\ temas\ have\ the\ same\ average\ height"\r\n
+comment1.params=
+comment1.target=Sports()
+comment2.params=n\ name
+comment2.target=Sports(int,\ java.lang.String)
+comment3.params=
+comment3.target=void\ fillHeight()
+comment4.params=
+comment4.target=double\ averageHeight()
+comment5.params=index
+comment5.target=double\ averageHeightHelper(int)
+comment6.params=s1\ s2
+comment6.target=java.lang.String\ compare(Sports,\ Sports)
+comment7.params=msg
+comment7.target=void\ display(java.lang.String)
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+numComments=9

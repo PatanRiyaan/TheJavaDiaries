@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Automorphic
+comment0.text=\r\nAn\ Automorphic\ number\ is\ a\ number\ whose\ square\ ends\ with\ the\ given\ number\ \r\nitself.\ E.g.\ (5)2\ \=\ 25,\ (25)2\ \=\ 625,\ (76)2\ \=\ 5776.\r\nDesign\ a\ class\ Automorphic\ to\ check\ if\ numbers\ in\ the\ given\ range\ are\ \r\nAutomorphic\ numbers\ or\ not.\ The\ member\ functions\ and\ data\ members\ of\ the\ \r\nclass\ are\ given\ below\:\r\nClass\ Name\ \:\ Automorphic\r\nData\ members/instance\ variables\:\r\nl,\ u\ \:lower\ and\ upper\ limits\ of\ the\ range\r\ncount\ \:frequency\ of\ the\ automorphic\ numbers\ in\ the\ range\ l\ and\ u\r\nMember\ functions\ \:\r\nAutomorphic(int\ l,\ int\ u)\:\ parameterised\ constructor\ to\ assign\ values\ to\ data\ \r\nmembers\r\nboolean\ check(int\ n)\ \:\ to\ check\ if\ n\ is\ an\ automorphic\ number.\ If\ yes\ it\ returns\ \r\ntrue\ otherwise\ returns\ false.\r\nvoid\ list(\ )\ \:\ to\ check\ all\ the\ numbers\ between\ the\ range\ l\ and\ u,\ by\ \r\ncalling\ check(int\ n)\ and\ to\ display\ only\ the\ automorphic\ \r\nnumbers.\ Also\ to\ display\ the\ frequency\ of\ the\ \r\nautomorphic\ numbers\ in\ the\ given\ range.\r\nSpecify\ the\ class\ Automorphic\ giving\ details\ of\ the\ parameterised\ constructor,\ \r\nboolean\ check(int\ n)\ and\ void\ list(\ ).\ Create\ one\ object\ in\ the\ main(\ )method\ and\ \r\ncall\ all\ the\ methods\ appropriately.\r\nSample\ input\r\nEnter\ the\ lower\ limit\ of\ the\ range->1\r\nEnter\ the\ upper\ limit\ of\ the\ range->1000\r\nSample\ output\r\nList\ of\ Automorphic\ numbers\ from\ 1\ to\ 1000\ \:\r\nNumber\ Square\ \r\n1\ 1\r\n5\ 25\r\n6\ 36\r\n25\ 625\r\n76\ 5776\r\n376\ 141376\r\n625\ 390625\r\nFrequency\ of\ Automorphic\ numbers\ between\ 1\ to\ 1000\ \:\ \r\n
+comment1.params=l\ u
+comment1.target=Automorphic(int,\ int)
+comment2.params=n
+comment2.target=boolean\ check(int)
+comment3.params=
+comment3.target=void\ list()
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

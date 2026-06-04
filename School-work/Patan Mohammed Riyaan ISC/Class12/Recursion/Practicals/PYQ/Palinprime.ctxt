@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Palinprime
+comment0.text=\r\nA\ class\ Palprime\ has\ been\ defined\ to\ display\ Palprime\ words\ of\ a\ sentence.A\ Palprime\ is\ a\ word\ that\ is\:\r\nA\ palindrome\r\nAnd\ has\ a\ length\ that\ is\ a\ prime\ number\r\nExample\:Input\:\ MY\ MOM\ POSSESSES\ A\ GOOD\ LEVEL\ OF\ KNOWLEDGE\ IN\ MALAYALAM\ Output\:\ MOM,\ LEVEL\r\nClass\ name\:\ Palprime\r\nData\ member/instance\ variable\:\r\nline\:\ to\ store\ a\ sentence\r\nMethods/Member\ functions\:\r\nPalprime()\:\ constructor\ to\ initialise\ data\ members\r\nvoid\ accept()\:\ to\ accept\ the\ sentence\ in\ UPPER\ CASE\r\nboolean\ isPalin(String\ n)\:\ to\ check\ whether\ the\ string\ n\ is\ a\ palindrome\r\nboolean\ primelem(String\ n)\:\ to\ check\ if\ the\ length\ of\ n\ is\ a\ prime\ number\r\nvoid\ display()\:\ to\ display\ the\ Palprime\ words\ by\ invoking\ isPalin()\ and\ primelem()\r\nTask\:Specify\ the\ class\ Palprime\ with\ all\ methods\ and\ constructor.\r\nDefine\ a\ main()\ function\ to\ create\ an\ object\ and\ call\ the\ member\ functions\ accordingly.
+comment1.params=
+comment1.target=Palinprime()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Palinprime\r\n
+comment2.params=y
+comment2.target=int\ sampleMethod(int)
+comment2.text=\r\n\ An\ example\ of\ a\ method\ -\ replace\ this\ comment\ with\ your\ own\r\n\r\n\ @param\ \ y\ \ a\ sample\ parameter\ for\ a\ method\r\n\ @return\ \ \ \ the\ sum\ of\ x\ and\ y\r\n
+numComments=3

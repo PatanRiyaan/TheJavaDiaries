@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Colsum
+comment0.text=\r\nDesign\ a\ class\ Colsum\ to\ check\ if\ the\ sum\ of\ elements\ in\ each\ corresponding\ column\ of\ two\ matrices\ is\ equal\ or\ not.\ \r\nAssume\ that\ the\ two\ matrices\ have\ the\ same\ dimensions.\r\nExample\:\r\nINPUT\:\r\n2\t3\t1\r\n7\t5\t6\r\n1\t4\t2\r\nMATRIX\ A\r\n7\t4\t2\r\n1\t3\t1\r\n2\t5\t6\r\nMATRIX\ B\r\nOUTPUT\:\ Sum\ of\ corresponding\ columns\ is\ equal.\r\nThe\ details\ of\ the\ members\ of\ the\ class\ are\ given\ below\:\r\n\r\nClass\ name\:\ Colsum\r\nData\ members/instance\ variables\:\r\nmat[][]\:\ to\ store\ the\ integer\ array\ elements\r\nm\:\ to\ store\ the\ number\ of\ rows\r\nn\:\ to\ store\ the\ number\ of\ columns\r\nMember\ functions/methods\:\r\nColsum(int\ mm,\ int\ nn)\:\ parameterized\ constructor\ to\ initialize\ the\ data\ members\ m\ \=\ mm\ and\ n\ \=\ nn\r\nvoid\ readArray()\:\ to\ accept\ the\ elements\ into\ the\ array\r\nboolean\ check(Colsum\ A,\ Colsum\ B)\:\ to\ check\ if\ the\ sum\ of\ elements\ in\ each\ column\ of\ the\ objects\ A\ and\ B\ \r\nis\ equal\ and\ return\ true,\ otherwise\ return\ false\r\nvoid\ print()\:\ to\ display\ the\ array\ elements\r\nSpecify\ the\ class\ Colsum\ giving\ details\ of\ the\ constructor,\ void\ readArray(),\ boolean\ check(Colsum,\ Colsum),\ \r\nand\ void\ print().\ \r\nDefine\ the\ main()\ function\ to\ create\ objects\ and\ call\ the\ functions\ accordingly\ to\ enable\ the\ task.\r\n
+comment1.params=
+comment1.target=Colsum()
+comment2.params=mm\ nn
+comment2.target=Colsum(int,\ int)
+comment3.params=
+comment3.target=void\ readArray()
+comment4.params=A\ B
+comment4.target=boolean\ check(Colsum,\ Colsum)
+comment5.params=
+comment5.target=void\ print()
+comment6.params=
+comment6.target=void\ main()
+numComments=7

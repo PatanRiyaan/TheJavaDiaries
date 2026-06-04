@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=num_pro
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ number_programs\ here.\r\n\ Gold\ Bach\:\ 8\ \=\ 3\ +\ 5\r\n\ @author\ (Patan\ Mohammed\ Riyaan,\ Class\ 11\ A)\r\n\ @version\ (27.6.24)\r\n\ new\ version\:\ ()\r\n
+comment1.params=n
+comment1.target=boolean\ isPrime(int)
+comment2.params=s
+comment2.target=java.lang.String\ rotate(java.lang.String)
+comment3.params=
+comment3.target=void\ isCPN()
+comment4.params=m
+comment4.target=boolean\ isGoldBach(int)
+comment5.params=n
+comment5.target=int\ rev(int)
+comment6.params=n
+comment6.target=boolean\ isAdam(int)
+comment7.params=m\ n
+comment7.target=boolean\ isPrimeAdam(int,\ int)
+numComments=8
