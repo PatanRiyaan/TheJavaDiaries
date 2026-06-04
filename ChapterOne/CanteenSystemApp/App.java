@@ -27,6 +27,10 @@ public class App {
 
                 String password = sc.nextLine();
                 studentName = studentData.loginStudent(id, password);
+                if (studentName == null) {
+                    System.out.println("Login failed. Please check your student ID and password and try again.");
+                    return; // Exit the application if login fails
+                }
                 break;
             case 2:
                 System.out.println("You have selected to register a new student account.");
