@@ -1,7 +1,7 @@
 package ChapterOne.CanteenSystemApp;
 
 public class BeverageItem extends MenuItem {
-    String bevItems[] = {"Coke 750ml", "Pepsi 750ml", "Sprite 750ml", "Fanta 750ml", "Coffee 250ml", "Indian Tea 250ml"};
+    String bevItems[] = {"1. Coke 750ml", "2. Pepsi 750ml", "3. Sprite 750ml", "4. Fanta 750ml", "5. Coffee 250ml", "6. Indian Tea 250ml"};
     int bevPrices[] = {20, 25, 20, 25, 30, 15};
     @Override
     public void display() {

@@ -1,7 +1,7 @@
 package ChapterOne.CanteenSystemApp;
 
 public class FoodItem extends MenuItem {
-    String foodItems[] = {"Veg Burger", "Chicken Burger", "French Fries", "Pizza", "Pasta", "Salad"};
+    String foodItems[] = {"1. Veg Burger", "2. Chicken Burger", "3. French Fries", "4. Pizza", "5. Pasta", "6. Salad"};
     int foodPrices[] = {50, 60, 40, 100, 80, 70};
     @Override
     public void display() {

@@ -34,15 +34,15 @@ public class StudentData extends App {
     }
 
     // Method to login a student
-    public boolean loginStudent(String id, String password) {
+    public String loginStudent(String id, String password) {
         for (int i = 0; i < studentIDs.length; i++) {
             if (studentIDs[i] != null && studentIDs[i].equals(id) && studentPasswords[i].equals(password)) {
                 System.out.println("Login successful! Welcome " + studentNames[i]);
-                return true;
+                return studentNames[i];
             }
         }
         System.out.println("Login failed. Invalid ID or password.");
-        return false;
+        return null;
     }
     
 }

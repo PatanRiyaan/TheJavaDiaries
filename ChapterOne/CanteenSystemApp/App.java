@@ -1,11 +1,17 @@
 package ChapterOne.CanteenSystemApp;
+
 import java.util.*;
+//things required:
+//payment interface or portal
+//database to store student data and order history. registered students data, id and password is storedeven after terminating the application. order history can be used to provide insights and recommendations to students based on their past orders. we can also use it to track popular items and manage inventory effectively.
+
 public class App {
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         StudentData studentData = new StudentData();
         System.out.println("Welcome to the Canteen System App!");
-
+        String studentName = null;
         //Login/Registration menu
         System.out.println("Please select one of the following options:");
         System.out.println("1. To login to your student account");
@@ -20,7 +26,7 @@ public class App {
                 System.out.println("Please enter your password.");
 
                 String password = sc.nextLine();
-                studentData.loginStudent(id, password);
+                studentName = studentData.loginStudent(id, password);
                 break;
             case 2:
                 System.out.println("You have selected to register a new student account.");
@@ -29,7 +35,7 @@ public class App {
                 String newId = sc.nextLine();
                 String newPassword = sc.nextLine();
                 studentData.registerStudent(name, newId, newPassword);
-                studentData.loginStudent(newId, newPassword);
+                studentName = studentData.loginStudent(newId, newPassword);
                 break;
             default:
                 System.out.println("Invalid option selected. Please try again.");
@@ -40,6 +46,24 @@ public class App {
         System.out.println("Here is the menu for today:");
         MenuItem menuItem1 = new MenuItem();
         menuItem1.display();
+
         //Order Placement
+        Order order = new Order();
+        order.getorder();
+        order.displayBill();
+
+        //Discount using Coupon code
+        System.out.println("Do you have a coupon code to apply for a discount? (Y/N)");
+        if (Character.toUpperCase(sc.next().charAt(0)) == 'Y') {
+            System.out.println("Please enter your coupon code:");
+            String couponCode = sc.next();
+            order.applyCoupon(couponCode);
+        }
+
+        //displaying the final bill after applying the discount
+        System.out.println("Student Name: " + studentName);
+        Bill bill = new Bill();
+        bill.generateBill(order);
     }
+
 }
